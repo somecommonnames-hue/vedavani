@@ -1,0 +1,1926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veda Vani Samudaya – Brahmin Senior Citizens Community</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Devanagari:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --saffron:#FF6B00;--deep-saffron:#E85D04;--gold:#D4AF37;--gold-light:#F5E6A3;
+  --maroon:#7B1F1F;--deep-maroon:#4A0E0E;--cream:#FFF8EE;--parchment:#F5ECD7;
+  --pale-gold:#FAF3DC;--text:#2B1810;--mid:#5C3317;--bdr:rgba(212,175,55,.3);
+  --shd:0 4px 24px rgba(120,40,0,.13);--green:#16a34a;--red:#dc2626;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--cream);font-family:'Crimson Pro',Georgia,serif;color:var(--text);font-size:18px;overflow-x:hidden}
+button,input,textarea,select{font-family:inherit}
+a{text-decoration:none;color:inherit}
+
+/* ── HEADER ── */
+.top-band{height:5px;background:linear-gradient(90deg,var(--deep-maroon),var(--maroon),var(--saffron),var(--gold),var(--saffron),var(--maroon),var(--deep-maroon))}
+header{background:linear-gradient(180deg,var(--deep-maroon) 0%,#6B1515 100%);position:relative;overflow:hidden}
+.header-pattern{position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5L35 20h15L38 29l5 15L30 35l-13 9 5-15L10 20h15z' fill='%23D4AF37' fill-opacity='.05'/%3E%3C/svg%3E");pointer-events:none}
+.header-grid{display:grid;grid-template-columns:1fr auto 1fr;align-items:start;padding:18px 28px 0;gap:16px;position:relative;z-index:1}
+.user-panel{display:flex;flex-direction:column;gap:8px;min-width:0}
+.user-top{display:flex;align-items:center;gap:12px;cursor:pointer}
+.user-av{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--saffron),var(--gold));border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:700;color:white;flex-shrink:0}
+.user-info{color:var(--gold-light);font-size:15px;line-height:1.5}
+.user-info strong{color:var(--gold);font-size:17px;display:block}
+.temple-banner{text-align:center;padding:6px 0 0}
+.om{font-size:54px;color:var(--gold);text-shadow:0 0 30px rgba(212,175,55,.6);display:block;line-height:1;animation:omglow 3s ease-in-out infinite}
+@keyframes omglow{0%,100%{text-shadow:0 0 20px rgba(212,175,55,.5)}50%{text-shadow:0 0 50px rgba(212,175,55,.9),0 0 80px rgba(255,107,0,.4)}}
+.site-title{font-family:'Cinzel Decorative',serif;font-size:30px;color:var(--gold);letter-spacing:2px;margin:4px 0;text-shadow:0 2px 8px rgba(0,0,0,.4)}
+.site-sub{font-family:'Noto Serif Devanagari',serif;font-size:15px;color:#FFCF8B;letter-spacing:3px;margin-bottom:3px}
+.site-tag{font-style:italic;color:rgba(255,243,212,.75);font-size:14px;margin-bottom:10px}
+.gopuram{width:100%;height:55px;display:block;margin-top:8px}
+
+/* Hindu Calendar Widget */
+.panchang-widget{background:linear-gradient(135deg,rgba(255,255,255,.1),rgba(212,175,55,.08));border:1.5px solid var(--bdr);border-radius:12px;padding:14px 18px;color:var(--gold-light);max-width:270px;margin-left:auto;backdrop-filter:blur(4px)}
+.pw-title{font-family:'Cinzel Decorative',serif;font-size:10px;color:var(--gold);letter-spacing:2px;text-transform:uppercase;border-bottom:1px solid var(--bdr);padding-bottom:6px;margin-bottom:10px}
+.pw-body{font-size:14px;line-height:1.8;color:#FFF3D4}
+.pw-body strong{color:var(--gold)}
+.auspicious{display:inline-block;background:linear-gradient(90deg,var(--saffron),var(--gold));color:white;font-size:11px;padding:2px 10px;border-radius:20px;font-weight:700;margin-top:6px}
+
+/* ── NAVIGATION ── */
+nav{background:linear-gradient(90deg,var(--deep-maroon),#5A0A0A,var(--deep-maroon));border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);position:sticky;top:0;z-index:200;box-shadow:0 4px 20px rgba(0,0,0,.5)}
+.nav-inner{display:flex;max-width:1400px;margin:0 auto;padding:0 16px;overflow-x:auto;scrollbar-width:none}
+.nav-inner::-webkit-scrollbar{display:none}
+.nav-btn{display:flex;align-items:center;gap:6px;color:var(--gold-light);padding:13px 16px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap;border:none;background:none;border-bottom:3px solid transparent;transition:all .2s;letter-spacing:.2px}
+.nav-btn:hover,.nav-btn.active{color:var(--gold);border-bottom-color:var(--gold);background:rgba(212,175,55,.08)}
+.nav-btn span:first-child{font-size:17px}
+
+/* ── LAYOUT ── */
+.app{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:250px 1fr 290px;gap:20px;padding:22px 18px;min-height:80vh}
+
+/* ── SIDEBAR LEFT ── */
+.sidebar-l{display:flex;flex-direction:column;gap:15px}
+.sidebar-r{display:flex;flex-direction:column;gap:15px}
+
+/* ── CARD ── */
+.card{background:white;border-radius:14px;overflow:hidden;box-shadow:var(--shd);border:1px solid rgba(212,175,55,.18)}
+.card-head{background:linear-gradient(135deg,var(--deep-maroon),#6B1515);padding:11px 16px;display:flex;align-items:center;gap:9px}
+.card-title{font-family:'Cinzel Decorative',serif;color:var(--gold);font-size:11px;letter-spacing:1px}
+.card-body{padding:14px 16px}
+
+/* City groups */
+.city-item{display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:8px;cursor:pointer;transition:all .15s;border:1px solid transparent;margin-bottom:3px;font-size:15px}
+.city-item:hover,.city-item.joined{background:var(--parchment);border-color:var(--bdr)}
+.city-dot{width:9px;height:9px;border-radius:50%;flex-shrink:0}
+.city-name{color:var(--mid);font-weight:600;flex:1}
+.city-count{font-size:12px;color:#999}
+.city-join{font-size:11px;background:var(--saffron);color:white;border:none;border-radius:10px;padding:2px 9px;cursor:pointer;font-weight:700;font-family:inherit}
+
+/* Quick links */
+.ql-item{display:flex;align-items:center;gap:9px;padding:9px 10px;border-radius:8px;font-size:15px;color:var(--mid);cursor:pointer;transition:all .15s;border-left:3px solid transparent;font-weight:600}
+.ql-item:hover{background:var(--parchment);border-left-color:var(--saffron);color:var(--maroon)}
+
+/* ── MAIN ── */
+.main-content{display:flex;flex-direction:column;gap:20px}
+
+/* Sections hidden by default */
+.section{display:none}
+.section.active{display:flex;flex-direction:column;gap:20px}
+
+/* ── CHANT BANNER ── */
+.chant-banner{background:linear-gradient(135deg,var(--deep-maroon),#6B1515);border-radius:16px;padding:26px 30px;position:relative;overflow:hidden;border:1px solid var(--bdr);box-shadow:var(--shd)}
+.chant-banner::after{content:'🕉️';position:absolute;right:28px;top:50%;transform:translateY(-50%);font-size:80px;opacity:.1;pointer-events:none}
+.live-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,80,80,.2);border:1px solid rgba(255,100,100,.4);color:#FF9090;font-size:12px;font-weight:700;padding:3px 12px;border-radius:20px;letter-spacing:1px;margin-bottom:10px}
+.live-dot{width:7px;height:7px;border-radius:50%;background:#FF4444;animation:blink 1.5s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.chant-title{font-family:'Cinzel Decorative',serif;font-size:21px;color:var(--gold);margin-bottom:5px}
+.chant-sub{color:rgba(255,243,212,.8);font-style:italic;font-size:16px;margin-bottom:18px}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap}
+.chant-stats{display:flex;gap:24px;margin-top:14px}
+.cstat{color:rgba(255,243,212,.65);font-size:14px}
+.cstat strong{color:var(--gold);font-size:17px}
+
+/* ── BUTTONS ── */
+.btn{display:inline-flex;align-items:center;gap:7px;padding:11px 26px;border-radius:30px;font-size:16px;font-weight:700;border:none;cursor:pointer;font-family:inherit;transition:all .2s;letter-spacing:.2px}
+.btn-primary{background:linear-gradient(90deg,var(--saffron),var(--deep-saffron));color:white}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(255,107,0,.45)}
+.btn-outline{background:transparent;color:var(--gold-light);border:1.5px solid rgba(212,175,55,.45)}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.btn-sm{display:inline-flex;align-items:center;gap:6px;padding:7px 16px;border-radius:20px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;transition:all .15s;border:1.5px solid}
+.btn-saffron{background:var(--saffron);color:white;border-color:var(--saffron)}
+.btn-saffron:hover{background:var(--deep-saffron)}
+.btn-maroon{background:var(--maroon);color:white;border-color:var(--maroon)}
+.btn-ghost{background:transparent;color:var(--mid);border-color:var(--bdr)}
+.btn-ghost:hover{background:var(--parchment);color:var(--maroon)}
+.btn-green{background:#16a34a;color:white;border-color:#16a34a}
+.btn-red{background:#dc2626;color:white;border-color:#dc2626}
+
+/* ── SHLOKA CARD ── */
+.shloka-card{background:linear-gradient(145deg,var(--pale-gold),var(--parchment));border:1.5px solid var(--bdr);border-radius:14px;padding:24px 28px;position:relative;overflow:hidden;box-shadow:var(--shd)}
+.shloka-card::before{content:'"';position:absolute;top:-15px;left:12px;font-size:130px;color:rgba(212,175,55,.12);font-family:Georgia,serif;line-height:1;pointer-events:none}
+.shloka-label{font-family:'Cinzel Decorative',serif;font-size:10px;color:var(--saffron);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
+.shloka-devanagari{font-family:'Noto Serif Devanagari',serif;font-size:21px;color:var(--maroon);line-height:1.8;margin-bottom:10px;font-weight:600}
+.shloka-roman{font-style:italic;color:#8B4513;font-size:15px;margin-bottom:8px;line-height:1.6}
+.shloka-meaning{color:var(--mid);font-size:14px;line-height:1.7;padding-top:10px;border-top:1px solid var(--bdr)}
+
+/* ── SECTION HEADING ── */
+.sec-heading{font-family:'Cinzel Decorative',serif;font-size:17px;color:var(--maroon);display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.sec-heading::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--bdr),transparent)}
+
+/* ── FORUMS GRID ── */
+.forums-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.forum-tile{background:white;border-radius:12px;padding:17px 15px;cursor:pointer;transition:all .2s;border:1px solid rgba(212,175,55,.18);box-shadow:0 2px 10px rgba(120,40,0,.07);display:flex;align-items:flex-start;gap:13px}
+.forum-tile:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(120,40,0,.14);border-color:var(--bdr)}
+.forum-icon{font-size:30px;width:50px;height:50px;background:var(--parchment);border-radius:11px;display:flex;align-items:center;justify-content:center;border:1px solid var(--bdr);flex-shrink:0}
+.forum-name{font-family:'Cinzel Decorative',serif;font-size:11px;color:var(--maroon);margin-bottom:3px;line-height:1.4}
+.forum-desc{font-size:12px;color:#888;line-height:1.4}
+.forum-count{font-size:11px;color:var(--saffron);font-weight:700;margin-top:4px}
+
+/* ── FORUM POSTS VIEW ── */
+.forum-view{display:none}
+.forum-view.active{display:flex;flex-direction:column;gap:16px}
+.back-btn{display:inline-flex;align-items:center;gap:7px;color:var(--saffron);cursor:pointer;font-size:15px;font-weight:600;margin-bottom:4px;background:none;border:none;padding:0}
+.back-btn:hover{color:var(--maroon)}
+.post-card{background:white;border-radius:13px;padding:20px;border:1px solid rgba(212,175,55,.18);box-shadow:0 2px 10px rgba(120,40,0,.06)}
+.post-header{display:flex;gap:13px;align-items:flex-start;margin-bottom:12px}
+.post-av{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;color:white;flex-shrink:0}
+.post-meta-top{flex:1}
+.post-author{font-weight:700;color:var(--maroon);font-size:16px}
+.post-info{font-size:12px;color:#999;margin-top:2px}
+.post-title{font-size:17px;font-weight:700;color:var(--text);margin-bottom:8px;cursor:pointer;line-height:1.4}
+.post-title:hover{color:var(--maroon)}
+.post-body{font-size:15px;color:#444;line-height:1.7;margin-bottom:12px}
+.post-actions{display:flex;gap:16px;align-items:center}
+.post-action{display:inline-flex;align-items:center;gap:5px;font-size:13px;color:#888;cursor:pointer;background:none;border:none;padding:4px 8px;border-radius:8px;transition:all .15s;font-family:inherit}
+.post-action:hover{background:var(--parchment);color:var(--maroon)}
+.post-action.liked{color:var(--saffron)}
+.reply-form{background:var(--parchment);border-radius:10px;padding:14px;margin-top:12px;border:1px solid var(--bdr)}
+.reply-input{width:100%;background:white;border:1px solid var(--bdr);border-radius:8px;padding:10px 14px;font-size:15px;font-family:inherit;resize:vertical;min-height:80px;color:var(--text)}
+.reply-input:focus{outline:none;border-color:var(--saffron)}
+.new-post-form{background:white;border-radius:13px;padding:22px;border:1px solid var(--bdr);box-shadow:var(--shd)}
+.form-label{font-size:14px;font-weight:600;color:var(--mid);margin-bottom:6px;display:block}
+.form-input{width:100%;border:1.5px solid var(--bdr);border-radius:8px;padding:10px 14px;font-size:16px;font-family:inherit;color:var(--text);background:var(--parchment);transition:border-color .15s}
+.form-input:focus{outline:none;border-color:var(--saffron);background:white}
+.form-group{margin-bottom:14px}
+
+/* ── FILE LIBRARY ── */
+.upload-zone{border:2px dashed var(--bdr);border-radius:12px;padding:32px;text-align:center;background:var(--pale-gold);cursor:pointer;transition:all .2s;position:relative}
+.upload-zone:hover,.upload-zone.dragover{border-color:var(--saffron);background:#FFF5E6}
+.upload-icon{font-size:40px;margin-bottom:10px}
+.upload-text{color:var(--mid);font-size:16px;line-height:1.6}
+.upload-hint{font-size:13px;color:#aaa;margin-top:5px}
+.files-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:16px}
+.file-card{background:white;border-radius:11px;padding:16px;border:1px solid var(--bdr);cursor:pointer;transition:all .2s;box-shadow:0 2px 8px rgba(120,40,0,.06)}
+.file-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(120,40,0,.12)}
+.file-icon{font-size:36px;margin-bottom:8px}
+.file-name{font-size:14px;font-weight:700;color:var(--maroon);margin-bottom:4px;word-break:break-word}
+.file-meta{font-size:12px;color:#888}
+.file-preview{background:var(--parchment);border-radius:8px;padding:12px;margin-top:8px;font-size:13px;color:var(--mid);max-height:100px;overflow:hidden}
+
+/* ── CHANT ROOM ── */
+.chant-room-page{background:linear-gradient(145deg,var(--deep-maroon),#1A0505);border-radius:16px;overflow:hidden;border:2px solid var(--bdr)}
+.cr-header{padding:20px 24px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--bdr)}
+.cr-title{font-family:'Cinzel Decorative',serif;color:var(--gold);font-size:18px}
+.cr-status{display:flex;align-items:center;gap:8px;color:rgba(255,243,212,.7);font-size:14px}
+.video-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;padding:16px}
+.video-cell{background:rgba(255,255,255,.06);border:1px solid var(--bdr);border-radius:10px;aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--gold-light);font-size:13px;text-align:center;position:relative;overflow:hidden}
+.video-cell.main{grid-column:1/-1;aspect-ratio:16/7}
+.video-cell video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vc-name{position:absolute;bottom:8px;left:10px;background:rgba(0,0,0,.6);color:white;font-size:12px;font-weight:600;padding:2px 10px;border-radius:12px}
+.vc-av{font-size:36px}
+.shloka-scroll-box{background:rgba(0,0,0,.4);margin:0 16px;border-radius:10px;padding:18px 24px;color:var(--gold-light);border:1px solid var(--bdr);text-align:center}
+.ssb-label{font-size:11px;color:var(--saffron);letter-spacing:2px;margin-bottom:8px;font-weight:700}
+.ssb-text{font-family:'Noto Serif Devanagari',serif;font-size:19px;line-height:1.9;color:var(--gold-light)}
+.ssb-roman{font-size:13px;color:rgba(255,243,212,.6);font-style:italic;margin-top:6px}
+.cr-controls{display:flex;align-items:center;justify-content:center;gap:14px;padding:20px;border-top:1px solid var(--bdr)}
+.ctrl{width:52px;height:52px;border-radius:50%;border:2px solid var(--bdr);background:rgba(255,255,255,.06);color:var(--gold-light);font-size:19px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s}
+.ctrl:hover{background:rgba(212,175,55,.15);border-color:var(--gold)}
+.ctrl.end{background:rgba(220,50,50,.2);border-color:rgba(220,50,50,.5);color:#FF9090}
+.ctrl.active-ctrl{background:rgba(255,107,0,.2);border-color:var(--saffron);color:var(--saffron)}
+
+/* ── SHLOKA LIBRARY ── */
+.shloka-list .shloka-item{background:white;border-radius:12px;padding:18px;border:1px solid var(--bdr);margin-bottom:12px;cursor:pointer;transition:all .2s}
+.shloka-item:hover{border-color:var(--saffron);box-shadow:var(--shd)}
+.shloka-item-title{font-family:'Cinzel Decorative',serif;font-size:13px;color:var(--maroon);margin-bottom:6px}
+.shloka-item-preview{font-family:'Noto Serif Devanagari',serif;font-size:16px;color:var(--mid);line-height:1.6}
+.shloka-item-tags{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}
+.tag{display:inline-block;background:var(--panchang);background:var(--pale-gold);border:1px solid var(--bdr);color:var(--mid);font-size:11px;padding:2px 10px;border-radius:12px}
+.search-bar{width:100%;border:1.5px solid var(--bdr);border-radius:30px;padding:11px 20px;font-size:16px;font-family:inherit;color:var(--text);background:white;margin-bottom:16px}
+.search-bar:focus{outline:none;border-color:var(--saffron)}
+.shloka-detail{background:white;border-radius:14px;padding:28px;border:1.5px solid var(--bdr);box-shadow:var(--shd)}
+
+/* ── EVENTS ── */
+.event-card{background:white;border-radius:12px;padding:18px;border:1px solid var(--bdr);display:flex;gap:16px;box-shadow:0 2px 10px rgba(120,40,0,.06);margin-bottom:12px}
+.event-date-box{width:56px;height:60px;background:linear-gradient(135deg,var(--saffron),var(--deep-saffron));border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:white;flex-shrink:0}
+.ed-day{font-size:24px;font-weight:700;line-height:1}
+.ed-month{font-size:10px;letter-spacing:1px;text-transform:uppercase}
+.event-info{flex:1}
+.event-title{font-size:17px;font-weight:700;color:var(--maroon);margin-bottom:4px}
+.event-detail{font-size:13px;color:#888;line-height:1.6}
+.event-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+
+/* ── MEMBERS ── */
+.members-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.member-card{background:white;border-radius:12px;padding:16px;text-align:center;border:1px solid var(--bdr);box-shadow:0 2px 8px rgba(120,40,0,.06);cursor:pointer;transition:all .2s}
+.member-card:hover{transform:translateY(-2px);border-color:var(--saffron)}
+.mc-av{width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;color:white;margin:0 auto 10px;border:2px solid var(--gold)}
+.mc-name{font-size:14px;font-weight:700;color:var(--maroon);margin-bottom:2px}
+.mc-city{font-size:12px;color:#888}
+.mc-online{width:10px;height:10px;border-radius:50%;background:#22c55e;border:2px solid white;display:inline-block;margin-right:4px}
+
+/* ── AUTH MODAL ── */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(30,5,5,.85);z-index:1000;align-items:center;justify-content:center;backdrop-filter:blur(4px)}
+.modal-overlay.open{display:flex}
+.modal-box{background:linear-gradient(145deg,var(--cream),var(--parchment));border:2px solid var(--bdr);border-radius:20px;width:94%;max-width:480px;max-height:90vh;overflow-y:auto;padding:32px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.modal-close{position:absolute;top:14px;right:18px;background:none;border:none;font-size:24px;cursor:pointer;color:var(--mid);line-height:1}
+.modal-title{font-family:'Cinzel Decorative',serif;color:var(--maroon);font-size:20px;margin-bottom:20px;text-align:center}
+
+/* Chant room modal */
+.chant-modal{display:none;position:fixed;inset:0;background:rgba(10,2,2,.9);z-index:500;align-items:center;justify-content:center;backdrop-filter:blur(6px)}
+.chant-modal.open{display:flex}
+.chant-modal-inner{width:96%;max-width:1000px;max-height:95vh;overflow-y:auto;position:relative}
+
+/* ── PROFILE SECTION ── */
+.profile-hero{background:linear-gradient(135deg,var(--deep-maroon),#6B1515);border-radius:16px;padding:32px;display:flex;gap:24px;align-items:center;color:var(--gold-light)}
+.profile-av-big{width:90px;height:90px;border-radius:50%;background:linear-gradient(135deg,var(--saffron),var(--gold));border:3px solid var(--gold);display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:700;color:white;flex-shrink:0}
+.profile-name{font-family:'Cinzel Decorative',serif;font-size:22px;color:var(--gold);margin-bottom:6px}
+.profile-details{font-size:15px;line-height:1.8;color:rgba(255,243,212,.8)}
+.stat-boxes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.stat-box{background:var(--parchment);border-radius:10px;padding:14px;text-align:center;border:1px solid var(--bdr)}
+.stat-val{font-size:26px;font-weight:700;color:var(--maroon)}
+.stat-key{font-size:12px;color:#888}
+
+/* ── RIGHT SIDEBAR ── */
+.event-mini{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid rgba(212,175,55,.15);align-items:flex-start}
+.event-mini:last-child{border-bottom:none}
+.em-date{width:44px;height:48px;background:linear-gradient(135deg,var(--saffron),var(--deep-saffron));border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:white;flex-shrink:0;font-size:11px}
+.em-day{font-size:20px;font-weight:700;line-height:1}
+.em-info{flex:1}
+.em-title{font-weight:700;font-size:14px;color:var(--maroon);line-height:1.3}
+.em-detail{font-size:12px;color:#888;margin-top:2px}
+.member-row{display:flex;align-items:center;gap:9px;padding:7px 0;border-bottom:1px solid rgba(212,175,55,.12)}
+.member-row:last-child{border-bottom:none}
+.mr-av{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:white;flex-shrink:0;position:relative}
+.online-pip{width:8px;height:8px;background:#22c55e;border-radius:50%;position:absolute;bottom:1px;right:1px;border:2px solid white}
+.mr-name{font-size:14px;color:var(--mid);font-weight:600}
+.mr-city{font-size:11px;color:#aaa}
+.chant-sched{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid rgba(212,175,55,.12);font-size:14px}
+.chant-sched:last-child{border-bottom:none}
+.sched-live{color:var(--saffron);font-weight:700;font-size:12px;background:rgba(255,107,0,.1);border:1px solid rgba(255,107,0,.3);padding:2px 10px;border-radius:12px}
+
+/* Tabs */
+.tab-bar{display:flex;border-bottom:2px solid var(--bdr);margin-bottom:16px}
+.tab{padding:9px 18px;font-size:14px;font-weight:600;cursor:pointer;color:#888;border-bottom:3px solid transparent;margin-bottom:-2px;transition:all .15s;background:none;border-top:none;border-left:none;border-right:none;font-family:inherit}
+.tab.active{color:var(--maroon);border-bottom-color:var(--saffron)}
+.tab:hover{color:var(--maroon)}
+
+/* Notifications */
+.toast{position:fixed;top:80px;right:20px;background:var(--maroon);color:white;padding:12px 22px;border-radius:12px;font-size:15px;z-index:9999;animation:toastin .3s ease,toastout .3s ease 2.7s forwards;box-shadow:var(--shd);border-left:4px solid var(--gold)}
+@keyframes toastin{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:translateX(0)}}
+@keyframes toastout{from{opacity:1}to{opacity:0;pointer-events:none}}
+
+/* Audio player */
+.audio-player{background:var(--parchment);border-radius:10px;padding:14px 18px;border:1px solid var(--bdr);display:flex;align-items:center;gap:14px;margin-top:10px}
+.audio-player audio{flex:1}
+
+/* Footer */
+footer{background:var(--deep-maroon);color:rgba(255,243,212,.6);text-align:center;padding:26px 20px;font-size:14px;border-top:3px solid var(--gold);line-height:2;margin-top:24px}
+footer .footer-links{display:flex;gap:20px;justify-content:center;margin-bottom:10px;flex-wrap:wrap}
+footer a{color:var(--gold);font-size:14px}
+.fab{position:fixed;bottom:26px;right:26px;background:linear-gradient(135deg,var(--saffron),var(--deep-saffron));color:white;width:58px;height:58px;border-radius:50%;font-size:24px;border:none;cursor:pointer;box-shadow:0 6px 24px rgba(255,107,0,.5);display:flex;align-items:center;justify-content:center;transition:all .2s;z-index:150}
+.fab:hover{transform:scale(1.1) translateY(-2px)}
+
+/* Responsive */
+@media(max-width:1100px){.app{grid-template-columns:210px 1fr}.sidebar-r{display:none}}
+@media(max-width:760px){.app{grid-template-columns:1fr;padding:12px}.sidebar-l{display:none}.header-grid{grid-template-columns:1fr}.panchang-widget{max-width:100%;margin:0}.forums-grid{grid-template-columns:1fr}.site-title{font-size:22px}.video-grid{grid-template-columns:1fr 1fr}}
+
+/* Helpers */
+.flex{display:flex}.items-center{align-items:center}.gap-2{gap:8px}.gap-3{gap:12px}.mt-2{margin-top:8px}.mt-3{margin-top:12px}.mt-4{margin-top:16px}.mb-2{margin-bottom:8px}.mb-3{margin-bottom:12px}.text-sm{font-size:14px}.text-xs{font-size:12px}.text-muted{color:#888}.text-saffron{color:var(--saffron)}.text-maroon{color:var(--maroon)}.text-gold{color:var(--gold)}.font-bold{font-weight:700}.w-full{width:100%}.badge{display:inline-block;background:rgba(255,107,0,.12);color:var(--saffron);font-size:11px;padding:2px 9px;border-radius:10px;font-weight:700;border:1px solid rgba(255,107,0,.3)}.badge-green{background:rgba(22,163,74,.1);color:var(--green);border-color:rgba(22,163,74,.3)}.divider{height:1px;background:var(--bdr);margin:14px 0}.info-box{background:var(--pale-gold);border:1px solid var(--bdr);border-radius:10px;padding:14px 18px;font-size:14px;color:var(--mid);line-height:1.7}
+</style>
+</head>
+<body>
+<div class="top-band"></div>
+
+<!-- ══ HEADER ══ -->
+<header>
+  <div class="header-pattern"></div>
+  <div class="header-grid">
+    <div class="user-panel">
+      <div class="user-top" onclick="openAuth()">
+        <div class="user-av" id="headerAv">🙏</div>
+        <div class="user-info">
+          <span style="font-size:13px;color:rgba(255,243,212,.6)">Namaskaram,</span>
+          <strong id="headerName">Guest</strong>
+        </div>
+      </div>
+      <div class="flex gap-2 mt-2" id="headerBtns">
+        <button class="btn btn-primary" style="padding:8px 18px;font-size:14px" onclick="openAuth('login')">🔑 Login / Join</button>
+      </div>
+    </div>
+    <div class="temple-banner">
+      <span class="om">ॐ</span>
+      <div class="site-title">Veda Vani Samudaya</div>
+      <div class="site-sub">वेद वाणी समुदाय</div>
+      <div class="site-tag">A sacred digital home for Brahmin Senior Citizens</div>
+    </div>
+    <div class="panchang-widget" id="panchangWidget">
+      <div class="pw-title">🪔 Hindu Panchang – Today</div>
+      <div class="pw-body" id="panchangBody">
+        <strong id="pw-tithi">Loading…</strong><br>
+        <span id="pw-vikram"></span><br>
+        <span id="pw-day"></span><br>
+        Nakshatra: <strong id="pw-nakshatra"></strong><br>
+        Yoga: <strong id="pw-yoga"></strong><br>
+        Sunrise: <strong id="pw-sunrise"></strong> &nbsp;|&nbsp; Sunset: <strong id="pw-sunset"></strong><br>
+        Rahu Kaal: <strong id="pw-rahu"></strong>
+      </div>
+      <span class="auspicious" id="pw-auspicious">Calculating…</span>
+      <div style="margin-top:8px;font-size:12px;color:rgba(255,243,212,.55)" id="pw-upcoming"></div>
+    </div>
+  </div>
+  <!-- Gopuram SVG -->
+  <svg class="gopuram" viewBox="0 0 1400 55" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <defs><pattern id="a" width="56" height="55" patternUnits="userSpaceOnUse"><path d="M0 55L0 28Q28 0 56 28L56 55Z" fill="rgba(212,175,55,.12)"/><path d="M0 55L0 32Q28 6 56 32L56 55" fill="none" stroke="rgba(212,175,55,.28)" stroke-width="1"/></pattern></defs>
+    <rect width="1400" height="55" fill="url(#a)"/>
+    <polygon points="682,2 700,1 710,26 695,36 672,26" fill="rgba(212,175,55,.35)"/>
+    <polygon points="690,0 700,0 706,16 696,20 686,16" fill="rgba(212,175,55,.6)"/>
+    <rect x="578" y="18" width="7" height="37" fill="rgba(212,175,55,.2)"/><rect x="620" y="26" width="7" height="29" fill="rgba(212,175,55,.2)"/>
+    <rect x="660" y="30" width="7" height="25" fill="rgba(212,175,55,.25)"/><rect x="726" y="30" width="7" height="25" fill="rgba(212,175,55,.25)"/>
+    <rect x="766" y="26" width="7" height="29" fill="rgba(212,175,55,.2)"/><rect x="808" y="18" width="7" height="37" fill="rgba(212,175,55,.2)"/>
+  </svg>
+</header>
+
+<!-- ══ NAVIGATION ══ -->
+<nav>
+  <div class="nav-inner">
+    <button class="nav-btn active" onclick="showSection('home',this)"><span>🏠</span>Home</button>
+    <button class="nav-btn" onclick="showSection('chant',this)"><span>🎵</span>Chant Room</button>
+    <button class="nav-btn" onclick="showSection('shlokas',this)"><span>📖</span>Shlokas</button>
+    <button class="nav-btn" onclick="showSection('forums',this)"><span>💬</span>Forums</button>
+    <button class="nav-btn" onclick="showSection('files',this)"><span>📂</span>File Library</button>
+    <button class="nav-btn" onclick="showSection('events',this)"><span>🗓️</span>Events</button>
+    <button class="nav-btn" onclick="showSection('cities',this)"><span>🏙️</span>City Groups</button>
+    <button class="nav-btn" onclick="showSection('members',this)"><span>👥</span>Members</button>
+    <button class="nav-btn" onclick="showSection('profile',this)"><span>👤</span>My Profile</button>
+  </div>
+</nav>
+
+<!-- ══ MAIN APP ══ -->
+<div class="app">
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="sidebar-l">
+    <div class="card">
+      <div class="card-head"><span>🏙️</span><span class="card-title">City Groups</span></div>
+      <div class="card-body" id="citySidebar"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><span>⚡</span><span class="card-title">Quick Links</span></div>
+      <div class="card-body">
+        <div class="ql-item" onclick="showSection('shlokas')">📿 Shloka Library</div>
+        <div class="ql-item" onclick="showSection('chant')">🎙️ Join Live Chant</div>
+        <div class="ql-item" onclick="showSection('files')">📄 Shloka Files</div>
+        <div class="ql-item" onclick="showSection('events')">📅 Upcoming Events</div>
+        <div class="ql-item" onclick="openForum('religious')">🏛️ Vedic Learning</div>
+        <div class="ql-item" onclick="openForum('finance')">💰 Finance Corner</div>
+        <div class="ql-item" onclick="openForum('stories')">📚 Stories Corner</div>
+        <div class="ql-item" onclick="openForum('kolam')">🌸 Kolam Gallery</div>
+        <div class="ql-item" onclick="openForum('cooking')">🍳 Recipes</div>
+        <div class="ql-item" onclick="openForum('travel')">✈️ Travel Club</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- ═══ HOME ═══ -->
+    <div class="section active" id="sec-home">
+      <!-- Chant Banner -->
+      <div class="chant-banner">
+        <div class="live-pill"><div class="live-dot"></div>LIVE NOW</div>
+        <div class="chant-title">🎵 Daily Shloka Chanting Room</div>
+        <div class="chant-sub" id="liveSubtext">Join members chanting together right now</div>
+        <div class="btn-row">
+          <button class="btn btn-primary" onclick="showSection('chant')">📹 Enter Chant Room</button>
+          <button class="btn btn-outline" onclick="showSection('events')">🔔 Chant Schedule</button>
+          <button class="btn btn-outline" onclick="showSection('files')">📋 Shloka Files</button>
+        </div>
+        <div class="chant-stats">
+          <div class="cstat"><strong id="liveCount">0</strong> Members</div>
+          <div class="cstat"><strong>6:00 AM</strong> Daily Start</div>
+          <div class="cstat"><strong id="fileCount">0</strong> Files</div>
+          <div class="cstat"><strong id="memberCount">0</strong> Registered</div>
+        </div>
+      </div>
+
+      <!-- Today's Shloka -->
+      <div id="todayShloka"></div>
+
+      <!-- Forums -->
+      <div class="sec-heading">💬 Community Forums</div>
+      <div class="forums-grid" id="forumsGrid"></div>
+
+      <!-- Recent Posts -->
+      <div class="card">
+        <div class="card-head"><span>🔔</span><span class="card-title">Recent Community Posts</span></div>
+        <div class="card-body" id="recentPosts"></div>
+      </div>
+    </div>
+
+    <!-- ═══ CHANT ROOM ═══ -->
+    <div class="section" id="sec-chant">
+      <div class="sec-heading">🎵 Live Chanting Room</div>
+      <div class="card">
+        <div class="card-body">
+          <div class="info-box mb-3">
+            <strong>How to use:</strong> Click <em>Start Camera & Mic</em> to join the live chanting room. Your camera/mic will activate. During the session, the shloka lyrics scroll automatically. Other members appear as participants. Click any shloka to chant along!
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px">
+            <button class="btn btn-primary" id="startCamBtn" onclick="startChantRoom()">📹 Start Camera & Mic</button>
+            <button class="btn btn-outline btn-sm" onclick="stopChantRoom()" id="stopCamBtn" style="display:none">📵 Leave Room</button>
+            <select class="form-input" id="shlokaSelect" style="width:auto;padding:8px 14px;font-size:14px;border-radius:20px">
+              <option value="0">Vishnu Sahasranamam</option>
+              <option value="1">Gayatri Mantra</option>
+              <option value="2">Mahamrityunjaya</option>
+              <option value="3">Hanuman Chalisa</option>
+              <option value="4">Ganesha Vandana</option>
+              <option value="5">Shiva Panchakshara</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="chant-room-page">
+        <div class="cr-header">
+          <div class="cr-title" id="crTitle">🎵 Vishnu Sahasranamam Session</div>
+          <div class="cr-status"><div class="live-dot"></div><span id="crParticipants">0 participants</span></div>
+        </div>
+        <div class="video-grid" id="videoGrid">
+          <div class="video-cell main" id="mainCell">
+            <div class="vc-av">🙏</div>
+            <div style="font-size:14px;color:var(--gold-light)">Start camera to join</div>
+          </div>
+          <div class="video-cell" id="sim1"><div class="vc-av">👩‍🦳</div><div style="font-size:12px">Vasudha K.<br><span style="color:#aaa;font-size:11px">Chennai</span></div></div>
+          <div class="video-cell" id="sim2"><div class="vc-av">👨‍🦳</div><div style="font-size:12px">Raghunathan I.<br><span style="color:#aaa;font-size:11px">Bengaluru</span></div></div>
+        </div>
+        <div class="shloka-scroll-box">
+          <div class="ssb-label">🔮 CURRENT VERSE <span id="verseNum">1 / 12</span></div>
+          <div class="ssb-text" id="verseText">विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः।<br>भूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः॥</div>
+          <div class="ssb-roman" id="verseRoman">Vishvam Vishṇur-Vashaṭkāro Bhūta-Bhavya-Bhavat-Prabhuḥ...</div>
+        </div>
+        <div class="cr-controls">
+          <button class="ctrl" id="micBtn" onclick="toggleMic()" title="Mute/Unmute">🎙️</button>
+          <button class="ctrl" id="camBtn" onclick="toggleCam()" title="Camera On/Off">📹</button>
+          <button class="ctrl" onclick="prevVerse()" title="Previous Verse">⏮️</button>
+          <button class="ctrl" onclick="nextVerse()" title="Next Verse">⏭️</button>
+          <button class="ctrl" onclick="toggleVersePlay()" id="playBtn" title="Auto-scroll verses">▶️</button>
+          <button class="ctrl" onclick="showSection('chant')" title="Chat">💬</button>
+          <button class="ctrl end" onclick="stopChantRoom()" title="Leave">📵</button>
+        </div>
+      </div>
+
+      <!-- Chant Chat -->
+      <div class="card">
+        <div class="card-head"><span>💬</span><span class="card-title">Session Chat</span></div>
+        <div class="card-body">
+          <div id="chantChat" style="max-height:200px;overflow-y:auto;margin-bottom:12px;display:flex;flex-direction:column;gap:8px">
+            <div style="font-size:13px;color:#aaa;text-align:center;padding:12px">Chat messages appear here during the session 🙏</div>
+          </div>
+          <div class="flex gap-2">
+            <input type="text" class="form-input" id="chatInput" placeholder="Type your message or 🙏 during chant…" style="flex:1" onkeydown="if(event.key==='Enter')sendChatMsg()">
+            <button class="btn btn-saffron btn-sm" onclick="sendChatMsg()">Send</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ SHLOKAS LIBRARY ═══ -->
+    <div class="section" id="sec-shlokas">
+      <div class="sec-heading">📖 Shloka Library</div>
+      <input type="text" class="search-bar" placeholder="🔍 Search shlokas by name, deity or mantra…" oninput="searchShlokas(this.value)" id="shlokaSearch">
+      <div id="shlokaDetail" style="display:none"></div>
+      <div class="shloka-list" id="shlokaList"></div>
+    </div>
+
+    <!-- ═══ FORUMS ═══ -->
+    <div class="section" id="sec-forums">
+      <div id="forumsIndex">
+        <div class="sec-heading">💬 Community Forums</div>
+        <div class="forums-grid" id="forumsGrid2"></div>
+      </div>
+      <div id="forumDetail" style="display:none">
+        <button class="back-btn" onclick="closeForumDetail()">← Back to Forums</button>
+        <div id="forumDetailContent"></div>
+      </div>
+    </div>
+
+    <!-- ═══ FILE LIBRARY ═══ -->
+    <div class="section" id="sec-files">
+      <div class="sec-heading">📂 Shloka File Library</div>
+      <div class="card">
+        <div class="card-head"><span>📤</span><span class="card-title">Upload Files</span></div>
+        <div class="card-body">
+          <div class="tab-bar">
+            <button class="tab active" onclick="switchFileTab('upload',this)">Upload New</button>
+            <button class="tab" onclick="switchFileTab('browse',this)">Browse Library</button>
+            <button class="tab" onclick="switchFileTab('mine',this)">My Uploads</button>
+          </div>
+          <div id="fileTabUpload">
+            <div class="upload-zone" id="uploadZone" onclick="document.getElementById('fileInput').click()" ondrop="handleDrop(event)" ondragover="event.preventDefault();this.classList.add('dragover')" ondragleave="this.classList.remove('dragover')">
+              <div class="upload-icon">📄</div>
+              <div class="upload-text">Drag & drop files here<br>or <strong style="color:var(--saffron)">click to browse</strong></div>
+              <div class="upload-hint">PDF, DOC, MP3, WAV, MP4, JPG, PNG · Max 50MB</div>
+            </div>
+            <input type="file" id="fileInput" style="display:none" multiple accept=".pdf,.doc,.docx,.mp3,.wav,.mp4,.jpg,.jpeg,.png,.gif" onchange="handleFileSelect(this.files)">
+            <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap" id="uploadedPreview"></div>
+          </div>
+          <div id="fileTabBrowse" style="display:none">
+            <input type="text" class="search-bar" placeholder="🔍 Search files…" oninput="searchFiles(this.value)" style="margin-bottom:12px">
+            <div class="files-grid" id="allFilesGrid"></div>
+          </div>
+          <div id="fileTabMine" style="display:none">
+            <div class="files-grid" id="myFilesGrid"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ EVENTS ═══ -->
+    <div class="section" id="sec-events">
+      <div class="sec-heading">🗓️ Events & Meet-Ups</div>
+      <div class="card mb-3">
+        <div class="card-head"><span>➕</span><span class="card-title">Create New Event</span></div>
+        <div class="card-body">
+          <div class="flex gap-2" style="flex-wrap:wrap">
+            <input type="text" class="form-input" id="evTitle" placeholder="Event Title (e.g. Mahashivratri Chant)" style="flex:2;min-width:200px">
+            <input type="date" class="form-input" id="evDate" style="flex:1;min-width:140px">
+            <input type="time" class="form-input" id="evTime" style="flex:1;min-width:120px">
+            <select class="form-input" id="evCity" style="flex:1;min-width:140px">
+              <option value="Online">Online</option>
+              <option value="Chennai">Chennai</option>
+              <option value="Bengaluru">Bengaluru</option>
+              <option value="Mumbai">Mumbai</option>
+              <option value="Hyderabad">Hyderabad</option>
+              <option value="Pune">Pune</option>
+              <option value="All Cities">All Cities</option>
+            </select>
+            <select class="form-input" id="evType" style="flex:1;min-width:140px">
+              <option value="🎵 Chanting">🎵 Chanting</option>
+              <option value="📿 Puja">📿 Puja</option>
+              <option value="🤝 Meetup">🤝 Meetup</option>
+              <option value="🎓 Learning">🎓 Learning</option>
+              <option value="🌸 Workshop">🌸 Workshop</option>
+            </select>
+          </div>
+          <textarea class="form-input mt-2" id="evDesc" placeholder="Description…" rows="2" style="margin-top:8px"></textarea>
+          <button class="btn btn-primary mt-2" onclick="createEvent()" style="margin-top:10px">➕ Add Event</button>
+        </div>
+      </div>
+      <div id="eventsList"></div>
+    </div>
+
+    <!-- ═══ CITY GROUPS ═══ -->
+    <div class="section" id="sec-cities">
+      <div class="sec-heading">🏙️ City-Based Groups</div>
+      <div class="info-box mb-3">Join your city group to connect with local Brahmin seniors, organize meetups, and discuss local temple events!</div>
+      <div id="citiesGrid" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px"></div>
+    </div>
+
+    <!-- ═══ MEMBERS ═══ -->
+    <div class="section" id="sec-members">
+      <div class="sec-heading">👥 Community Members</div>
+      <input type="text" class="search-bar" placeholder="🔍 Search members by name or city…" oninput="searchMembers(this.value)">
+      <div class="members-grid" id="membersGrid"></div>
+    </div>
+
+    <!-- ═══ PROFILE ═══ -->
+    <div class="section" id="sec-profile">
+      <div id="profileContent"></div>
+    </div>
+
+  </main>
+
+  <!-- RIGHT SIDEBAR -->
+  <aside class="sidebar-r">
+    <div class="card">
+      <div class="card-head"><span>🗓️</span><span class="card-title">Upcoming Events</span></div>
+      <div class="card-body" id="sidebarEvents"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><span>🟢</span><span class="card-title">Members Online</span></div>
+      <div class="card-body" id="onlineMembers"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><span>⏰</span><span class="card-title">Daily Chant Schedule</span></div>
+      <div class="card-body">
+        <div class="chant-sched"><span>🌅 <strong>6:00 AM</strong></span><span>Suprabhatam</span></div>
+        <div class="chant-sched"><span>☀️ <strong>8:00 AM</strong></span><span>Vishnu Sahasranamam</span></div>
+        <div class="chant-sched"><span>🌤️ <strong>11:00 AM</strong></span><span>Gayatri Japa</span></div>
+        <div class="chant-sched"><span>🌆 <strong>6:00 PM</strong></span><span class="sched-live">🔴 LIVE NOW</span></div>
+        <div class="chant-sched"><span>🌙 <strong>8:00 PM</strong></span><span>Lalitha Sahasranama</span></div>
+        <div class="chant-sched"><span>🌙 <strong>9:00 PM</strong></span><span>Hanuman Chalisa</span></div>
+        <button class="btn btn-saffron btn-sm w-full" style="margin-top:12px;justify-content:center" onclick="showSection('chant')">Join Next Session →</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head"><span>📊</span><span class="card-title">Community Stats</span></div>
+      <div class="card-body">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center">
+          <div style="background:var(--parchment);border-radius:9px;padding:12px;border:1px solid var(--bdr)"><div style="font-size:24px;font-weight:700;color:var(--maroon)" id="statMembers">0</div><div style="font-size:11px;color:#888">Members</div></div>
+          <div style="background:var(--parchment);border-radius:9px;padding:12px;border:1px solid var(--bdr)"><div style="font-size:24px;font-weight:700;color:var(--maroon)" id="statFiles">0</div><div style="font-size:11px;color:#888">Files</div></div>
+          <div style="background:var(--panchang);background:var(--parchment);border-radius:9px;padding:12px;border:1px solid var(--bdr)"><div style="font-size:24px;font-weight:700;color:var(--maroon)" id="statPosts">0</div><div style="font-size:11px;color:#888">Posts</div></div>
+          <div style="background:var(--parchment);border-radius:9px;padding:12px;border:1px solid var(--bdr)"><div style="font-size:24px;font-weight:700;color:var(--maroon)" id="statCities">19</div><div style="font-size:11px;color:#888">Cities</div></div>
+        </div>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<!-- AUTH MODAL -->
+<div class="modal-overlay" id="authModal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('authModal')">✕</button>
+    <div id="authContent"></div>
+  </div>
+</div>
+
+<!-- PROFILE VIEW MODAL -->
+<div class="modal-overlay" id="profileModal">
+  <div class="modal-box" style="max-width:520px">
+    <button class="modal-close" onclick="closeModal('profileModal')">✕</button>
+    <div id="profileModalContent"></div>
+  </div>
+</div>
+
+<button class="fab" onclick="showSection('chant')" title="Join Live Chant">🎵</button>
+
+<footer>
+  <div class="footer-links">
+    <a href="#">About Us</a><a href="#">Guidelines</a><a href="#">Privacy</a>
+    <a href="#">Donate 🙏</a><a href="#">Volunteer</a><a href="#">Contact</a>
+  </div>
+  <div style="color:var(--gold);font-family:'Cinzel Decorative',serif;font-size:12px;letter-spacing:2px;margin-bottom:6px">॥ सर्वे भवन्तु सुखिनः ॥</div>
+  <div>© 2025 Veda Vani Samudaya · Built entirely with open source tools · Running in your browser · Zero cost</div>
+</footer>
+
+<script>
+// ═══════════════════════════════════════════════════════════
+// DATA LAYER — localStorage-backed persistence
+// ═══════════════════════════════════════════════════════════
+
+const DB = {
+  get(k){try{return JSON.parse(localStorage.getItem('vvs_'+k))||null}catch{return null}},
+  set(k,v){localStorage.setItem('vvs_'+k,JSON.stringify(v))},
+  getArr(k){return DB.get(k)||[]},
+  pushTo(k,item){const a=DB.getArr(k);a.push(item);DB.set(k,a);return item}
+};
+
+// Current session user
+let currentUser = DB.get('currentUser');
+
+// ═══ SEED DATA ═══
+function seedIfEmpty(){
+  if(DB.getArr('members').length===0){
+    const seed=[
+      {id:'m1',name:'Vasudha Krishnamurthy',city:'Chennai',gotra:'Bharadwaja',email:'vasudha@demo.com',avatar:'👩‍🦳',color:'#E53935',joined:Date.now()-86400000*30,online:true},
+      {id:'m2',name:'Raghunathan Iyer',city:'Bengaluru',gotra:'Kashyapa',email:'raghu@demo.com',avatar:'👨‍🦳',color:'#1565C0',joined:Date.now()-86400000*25,online:true},
+      {id:'m3',name:'Subbulakshmi Sharma',city:'Hyderabad',gotra:'Vatsa',email:'subbu@demo.com',avatar:'👩',color:'#2E7D32',joined:Date.now()-86400000*20,online:false},
+      {id:'m4',name:'Krishnaswamy Bhat',city:'Mumbai',gotra:'Atreya',email:'krish@demo.com',avatar:'👴',color:'#6A1B9A',joined:Date.now()-86400000*15,online:true},
+      {id:'m5',name:'Padmavathi Rao',city:'Mysuru',gotra:'Kaundinya',email:'padma@demo.com',avatar:'👵',color:'#AD1457',joined:Date.now()-86400000*10,online:false},
+      {id:'m6',name:'Venkataraman Sarma',city:'Chennai',gotra:'Vishwamitra',email:'venkat@demo.com',avatar:'🧓',color:'#00695C',joined:Date.now()-86400000*8,online:true},
+      {id:'m7',name:'Seetha Ranganathan',city:'Coimbatore',gotra:'Harita',email:'seetha@demo.com',avatar:'👩‍🦱',color:'#F57F17',joined:Date.now()-86400000*5,online:true},
+      {id:'m8',name:'Anantharaman Sharma',city:'Pune',gotra:'Parasara',email:'ananth@demo.com',avatar:'👨‍🦱',color:'#4527A0',joined:Date.now()-86400000*3,online:false},
+    ];
+    DB.set('members',seed);
+  }
+
+  if(DB.getArr('posts').length===0){
+    const posts=[
+      {id:'p1',forumId:'cooking',authorId:'m1',author:'Vasudha Krishnamurthy',avatar:'👩‍🦳',color:'#E53935',city:'Chennai',title:'Thengai Paal Payasam for Mahashivratri',body:'Sharing my grandmother\'s original recipe for Thengai Paal Payasam! This works perfectly even for beginners. The secret is using fresh coconut milk and a pinch of edible camphor. I will share step-by-step instructions.',likes:[],replies:[{id:'r1',authorId:'m2',author:'Raghunathan Iyer',body:'Wonderful! Our family also makes this. We add a few strands of saffron. Please do share the full recipe!',timestamp:Date.now()-3600000*2}],timestamp:Date.now()-3600000*5,pinned:true},
+      {id:'p2',forumId:'religious',authorId:'m2',author:'Raghunathan Iyer',avatar:'👨‍🦳',color:'#1565C0',city:'Bengaluru',title:'Uploaded full Vishnu Sahasranamam PDF with meanings',body:'I have uploaded the full PDF of Vishnu Sahasranamam with Tamil and English meanings. Also added an MP3 audio file. Please use for tomorrow\'s chant session. The pronunciation guide is also included.',likes:['m1','m5'],replies:[{id:'r2',authorId:'m3',author:'Subbulakshmi Sharma',body:'Bahut dhanyavaad! This is very helpful. I will share with my city group too.',timestamp:Date.now()-3600000*3}],timestamp:Date.now()-3600000*6},
+      {id:'p3',forumId:'kolam',authorId:'m3',author:'Subbulakshmi Sharma',avatar:'👩',color:'#2E7D32',city:'Hyderabad',title:'My Padi Kolam – 21 dots pattern for Shukravara',body:'My Padi Kolam for today! 21 dots pattern. Took 40 minutes in the early morning. The interlocking loops represent the interconnectedness of all life. Sharing the step-by-step guide for beginners.',likes:['m1','m4','m6'],replies:[],timestamp:Date.now()-3600000*3},
+      {id:'p4',forumId:'finance',authorId:'m4',author:'Krishnaswamy Bhat',avatar:'👴',color:'#6A1B9A',city:'Mumbai',title:'Senior Citizens Savings Scheme rates updated!',body:'RBI has revised Senior Citizens Savings Scheme interest. Post office FD now giving 7.5%. Here is a comparison of top safe options for senior citizens in 2025: SCSS, POMIS, Tax-free bonds and RBI Floating Rate Bonds. All details attached.',likes:['m2','m5','m7'],replies:[{id:'r3',authorId:'m8',author:'Anantharaman Sharma',body:'Very useful comparison! Can you also add information about the Senior Citizen Income Tax exemption limits?',timestamp:Date.now()-7200000}],timestamp:Date.now()-86400000},
+      {id:'p5',forumId:'stories',authorId:'m5',author:'Padmavathi Rao',avatar:'👵',color:'#AD1457',city:'Mysuru',title:'Story: The Wise Crow and the Water Pot',body:'Here is a Panchatantra story I told my 6-year-old granddaughter yesterday. She loved it! "Once a thirsty crow found a pot with a little water at the bottom. The crow could not reach it. So it thought — and dropped pebbles one by one until the water rose high enough to drink. Wisdom and patience always find a way." Children learn problem-solving through such stories.',likes:['m1','m6','m7'],replies:[],timestamp:Date.now()-86400000*2},
+      {id:'p6',forumId:'travel',authorId:'m7',author:'Seetha Ranganathan',avatar:'👩‍🦱',color:'#F57F17',city:'Coimbatore',title:'Tirupati trip tips for senior citizens',body:'Just returned from Tirupati with my husband (both 68). Sharing tips: Book Special Entry Darshan tickets online well in advance. The Divya Darshan queue is free but can take 4-6 hours. Accommodation at TTD guest houses is comfortable and affordable. Best time is October-February for cool weather.',likes:['m1','m4'],replies:[],timestamp:Date.now()-86400000*3},
+    ];
+    DB.set('posts',posts);
+  }
+
+  if(DB.getArr('events').length===0){
+    const now=new Date();
+    const events=[
+      {id:'e1',title:'Mahashivratri Chanting',date:new Date(now.getFullYear(),now.getMonth(),now.getDate()+5).toISOString().split('T')[0],time:'6:00 AM',city:'Online',type:'🎵 Chanting',desc:'Join us for the grand Mahashivratri night-long Shiva chanting. We will chant Om Namah Shivaya and Shiva Panchakshara throughout the night.',attendees:['m1','m2','m3','m4','m5']},
+      {id:'e2',title:'Chennai Seniors Satsang',date:new Date(now.getFullYear(),now.getMonth(),now.getDate()+10).toISOString().split('T')[0],time:'10:00 AM',city:'Chennai',type:'🤝 Meetup',desc:'Monthly in-person satsang for Chennai members. Venue: Mylapore Kapaleeswarar Temple premises. Lunch prasad will be served.',attendees:['m1','m6']},
+      {id:'e3',title:'Kolam Design Workshop',date:new Date(now.getFullYear(),now.getMonth(),now.getDate()+15).toISOString().split('T')[0],time:'5:00 PM',city:'Online',type:'🌸 Workshop',desc:'Online kolam workshop — learn Padi Kolam, Sikku Kolam, and Pulli Kolam from expert Smt. Kamakshi Subramaniam.',attendees:['m3','m7']},
+      {id:'e4',title:'Vedic Astrology for Seniors',date:new Date(now.getFullYear(),now.getMonth(),now.getDate()+20).toISOString().split('T')[0],time:'4:00 PM',city:'Online',type:'🎓 Learning',desc:'Introduction to reading the Hindu Panchang and understanding auspicious timings for daily life. By Pandit Anantha Krishnan.',attendees:[]},
+    ];
+    DB.set('events',events);
+  }
+
+  if(DB.getArr('uploadedFiles').length===0){
+    DB.set('uploadedFiles',[
+      {id:'f1',name:'Vishnu_Sahasranamam.pdf',type:'application/pdf',icon:'📄',category:'Shloka PDF',uploader:'Raghunathan Iyer',uploaderId:'m2',timestamp:Date.now()-86400000*2,size:'2.3 MB'},
+      {id:'f2',name:'Gayatri_Mantra_Guide.pdf',type:'application/pdf',icon:'📄',category:'Shloka PDF',uploader:'Vasudha Krishnamurthy',uploaderId:'m1',timestamp:Date.now()-86400000*3,size:'1.1 MB'},
+      {id:'f3',name:'Hanuman_Chalisa_Audio.mp3',type:'audio/mp3',icon:'🎵',category:'Audio',uploader:'Krishnaswamy Bhat',uploaderId:'m4',timestamp:Date.now()-86400000*4,size:'4.7 MB'},
+      {id:'f4',name:'Lalitha_Sahasranama.pdf',type:'application/pdf',icon:'📄',category:'Shloka PDF',uploader:'Subbulakshmi Sharma',uploaderId:'m3',timestamp:Date.now()-86400000*5,size:'3.2 MB'},
+      {id:'f5',name:'Kolam_Patterns_Book.pdf',type:'application/pdf',icon:'📄',category:'Arts',uploader:'Padmavathi Rao',uploaderId:'m5',timestamp:Date.now()-86400000*6,size:'5.8 MB'},
+    ]);
+  }
+
+  if(DB.getArr('cityMembers').length===0){
+    DB.set('cityMembers',{Chennai:['m1','m6'],Bengaluru:['m2'],Mumbai:['m4'],Hyderabad:['m3'],Mysuru:['m5'],Coimbatore:['m7'],Pune:['m8']});
+  }
+}
+
+// ═══════════════════════════════════════════════════════════
+// PANCHANG ENGINE — Pure JavaScript astronomical calculation
+// ═══════════════════════════════════════════════════════════
+
+const TITHIS=['Pratipada','Dwitiya','Tritiya','Chaturthi','Panchami','Shashthi','Saptami','Ashtami','Navami','Dashami','Ekadashi','Dwadashi','Trayodashi','Chaturdashi','Purnima'];
+const NAKSHATRAS=['Ashwini','Bharani','Krittika','Rohini','Mrigashira','Ardra','Punarvasu','Pushya','Ashlesha','Magha','Purva Phalguni','Uttara Phalguni','Hasta','Chitra','Swati','Vishakha','Anuradha','Jyeshtha','Moola','Purva Ashadha','Uttara Ashadha','Shravana','Dhanishtha','Shatabhisha','Purva Bhadrapada','Uttara Bhadrapada','Revati'];
+const YOGAS=['Vishkambha','Priti','Ayushman','Saubhagya','Shobhana','Atiganda','Sukarma','Dhriti','Shula','Ganda','Vriddhi','Dhruva','Vyaghata','Harshana','Vajra','Siddhi','Vyatipata','Variyana','Parigha','Shiva','Siddha','Sadhya','Shubha','Shukla','Brahma','Indra','Vaidhriti'];
+const PAKSHAS=['Shukla','Krishna'];
+const MONTHS_VIKRAM=['Chaitra','Vaishakha','Jyeshtha','Ashadha','Shravana','Bhadrapada','Ashvina','Kartika','Margashirsha','Pausha','Magha','Phalguna'];
+const RAHU_KAAL_DAY=[['7:30','9:00'],['15:00','16:30'],['12:00','13:30'],['13:30','15:00'],['10:30','12:00'],['9:00','10:30'],['16:30','18:00']];
+const AUSPICIOUS_TITHIS=['Pratipada','Panchami','Saptami','Dashami','Ekadashi','Dwadashi','Trayodashi','Purnima'];
+const FESTIVALS=[
+  {month:1,tithi:14,name:'Mahashivratri (approx)'},
+  {month:3,tithi:0,name:'Ugadi/Gudi Padwa'},
+  {month:4,tithi:0,name:'Akshaya Tritiya'},
+  {month:7,tithi:14,name:'Krishna Janmashtami (approx)'},
+  {month:9,tithi:14,name:'Navaratri begins'},
+  {month:10,tithi:0,name:'Diwali (approx)'},
+];
+
+function calcPanchang(date){
+  // Known new moon: Jan 29, 2025 at 12:35 UTC
+  const newMoon=new Date('2025-01-29T12:35:00Z');
+  const LUNAR=29.53059,SIDEREAL=27.32166;
+  const diffDays=(date-newMoon)/(86400000);
+  const cyclePos=((diffDays%LUNAR)+LUNAR)%LUNAR;
+  const tithiRaw=Math.floor(cyclePos/(LUNAR/30));
+  const paksha=tithiRaw<15?'Shukla':'Krishna';
+  const tithiIdx=tithiRaw%15;
+  const tithi=TITHIS[tithiIdx]||(tithiRaw===29?'Amavasya':'Purnima');
+  const nkIdx=Math.floor(((diffDays%SIDEREAL)+SIDEREAL)%SIDEREAL/(SIDEREAL/27));
+  const nakshatra=NAKSHATRAS[nkIdx];
+  const yogaIdx=Math.floor((tithiRaw*27/30+nkIdx)%27);
+  const yoga=YOGAS[yogaIdx];
+  const d=date;
+  const vikramMonth=MONTHS_VIKRAM[d.getMonth()];
+  const vikramYear=d.getFullYear()+56+(d.getMonth()>2?1:0);
+  const dow=date.getDay();
+  const rahu=RAHU_KAAL_DAY[dow];
+  const isAuspicious=AUSPICIOUS_TITHIS.includes(tithi)&&paksha==='Shukla';
+  // Sunrise/sunset approx (Chennai ~6:15-6:45 / 18:10-18:30)
+  const monthN=d.getMonth();
+  const sunriseH=6+(monthN<3||monthN>8?25:15)/60;
+  const sunsetH=18+(monthN<3||monthN>8?5:20)/60;
+  const fmtT=h=>{const hh=Math.floor(h),mm=Math.round((h-hh)*60);return `${hh}:${mm<10?'0'+mm:mm} AM/PM`};
+  // Sunrise as string
+  const srH=Math.floor(sunriseH),srM=Math.round((sunriseH-srH)*60);
+  const ssH=Math.floor(sunsetH),ssM=Math.round((sunsetH-ssH)*60);
+  return {
+    tithi:`${paksha} ${tithi}`,paksha,tithi,nakshatra,yoga,
+    vikramMonth,vikramYear,
+    sunrise:`${srH}:${srM<10?'0'+srM:srM} AM`,
+    sunset:`${ssH}:${ssM<10?'0'+ssM:ssM} PM`,
+    rahuKaal:`${rahu[0]}–${rahu[1]}`,
+    isAuspicious,
+    tithiRaw
+  };
+}
+
+function renderPanchang(){
+  const today=new Date();
+  const p=calcPanchang(today);
+  const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  document.getElementById('pw-tithi').textContent=`${p.paksha} ${p.tithi}`;
+  document.getElementById('pw-vikram').textContent=`${p.vikramMonth} Masa, Vikram Samvat ${p.vikramYear}`;
+  document.getElementById('pw-day').textContent=`${days[today.getDay()]}, ${today.getDate()} ${months[today.getMonth()]} ${today.getFullYear()}`;
+  document.getElementById('pw-nakshatra').textContent=p.nakshatra;
+  document.getElementById('pw-yoga').textContent=p.yoga;
+  document.getElementById('pw-sunrise').textContent=p.sunrise;
+  document.getElementById('pw-sunset').textContent=p.sunset;
+  document.getElementById('pw-rahu').textContent=p.rahuKaal;
+  const aEl=document.getElementById('pw-auspicious');
+  aEl.textContent=p.isAuspicious?'✨ Auspicious Day':'🙏 Regular Day';
+  aEl.style.background=p.isAuspicious?'linear-gradient(90deg,var(--saffron),var(--gold))':'rgba(212,175,55,0.3)';
+  // Upcoming festival
+  const upcoming=FESTIVALS.find(f=>f.month===today.getMonth());
+  document.getElementById('pw-upcoming').textContent=upcoming?`Upcoming: ${upcoming.name}`:'';
+}
+
+// ═══════════════════════════════════════════════════════════
+// SHLOKAS DATA
+// ═══════════════════════════════════════════════════════════
+const SHLOKAS=[
+  {id:'s1',name:'Vishnu Sahasranamam',deity:'Vishnu',type:'Sahasranamam',tags:['Vishnu','Protection','Daily'],
+  devanagari:'विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः।\nभूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः॥\nपूतात्मा परमात्मा च मुक्तानां परमा गतिः।\nअव्ययः पुरुषः साक्षी क्षेत्रज्ञोऽक्षर एव च॥',
+  roman:'Vishvam Vishṇur-Vashaṭkāro Bhūta-Bhavya-Bhavat-Prabhuḥ\nBhūtakṛd Bhūtabhṛd Bhāvo Bhūtātmā Bhūtabhāvanaḥ\nPūtātmā Paramātmā ca Muktānāṃ Paramā Gatiḥ\nAvyayaḥ Puruṣaḥ Sākṣī Kṣetrajño\'kṣara Eva ca',
+  meaning:'The Universe itself (in its cosmic form), the all-pervading Vishnu, the Lord of past, present and future — the creator and sustainer of all beings, the very essence of existence, the pure Soul, the Supreme Soul, and the ultimate refuge of the liberated.'},
+  {id:'s2',name:'Gayatri Mantra',deity:'Savitri',type:'Vedic Mantra',tags:['Vedic','Sun','Wisdom','Daily'],
+  devanagari:'ॐ भूर्भुवः स्वः।\nतत्सवितुर्वरेण्यं\nभर्गो देवस्य धीमहि।\nधियो यो नः प्रचोदयात्॥',
+  roman:'Oṃ Bhūr-Bhuvaḥ Svaḥ\nTat-Savitor-Vareṇyaṃ\nBhargo Devasya Dhīmahi\nDhiyo Yo Naḥ Pracodayāt',
+  meaning:'O God, you are the giver of life, remover of pain and sorrow and the bestower of happiness; O Creator of the Universe, may we receive your supreme, sin-destroying light; may you guide our intellect in the right direction.'},
+  {id:'s3',name:'Mahamrityunjaya Mantra',deity:'Shiva',type:'Healing Mantra',tags:['Shiva','Healing','Protection'],
+  devanagari:'ॐ त्र्यम्बकं यजामहे\nसुगन्धिं पुष्टिवर्धनम्।\nउर्वारुकमिव बन्धनान्\nमृत्योर्मुक्षीय माऽमृतात्॥',
+  roman:'Oṃ Tryambakaṃ Yajāmahe\nSugandhinṃ Puṣṭivardhanaṃ\nUrvārukamiva Bandhanān\nMṛtyor Mukṣīya Māmṛtāt',
+  meaning:'We worship the three-eyed One (Lord Shiva) who is fragrant and who nourishes all beings. May He liberate us from death for the sake of immortality, even as the cucumber is severed from its bondage to the creeper.'},
+  {id:'s4',name:'Ganesha Vandana',deity:'Ganesha',type:'Stotra',tags:['Ganesha','New Beginnings','Daily'],
+  devanagari:'वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥\nशुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम्।\nप्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशान्तये॥',
+  roman:'Vakratuṇḍa Mahākāya Sūrya-koṭi Samaprabha\nNirvighnaṃ Kuru Me Deva Sarva-kāryeṣu Sarvadā\nŚuklāmbaradharaṃ Viṣṇuṃ Śaśivarṇaṃ Caturbhujam\nPrasannavadanaṃ Dhyāyet Sarvavighnopasāntaye',
+  meaning:'O Lord Ganesha of curved trunk, massive body and brilliance of a million suns — please make all my works free of obstacles, always. I meditate on Vishnu clothed in white, of moon-like complexion, with four arms and a pleasant face — for the removal of all obstacles.'},
+  {id:'s5',name:'Shiva Panchakshara Stotra',deity:'Shiva',type:'Stotra',tags:['Shiva','Panchakshara','Om Namah Shivaya'],
+  devanagari:'नागेन्द्रहाराय त्रिलोचनाय\nभस्माङ्गरागाय महेश्वराय।\nनित्याय शुद्धाय दिगम्बराय\nतस्मै नकाराय नमः शिवाय॥\nमन्दाकिनीसलिलचन्दनचर्चिताय\nनन्दीश्वरप्रमथनाथमहेश्वराय।',
+  roman:'Nāgendrahārāya Trilocanāya\nBhasmāṅgarāgāya Maheśvarāya\nNityāya Śuddhāya Digambarāya\nTaskmai Nakārāya Namaḥ Śivāya',
+  meaning:'To the one who wears the king of serpents as a garland, who has three eyes, whose body is smeared with sacred ash, who is the great Lord, who is eternal, pure and sky-clad — to the syllable "Na" in Om Namah Shivaya, I bow in salutation to Shiva.'},
+  {id:'s6',name:'Saraswati Vandana',deity:'Saraswati',type:'Stotra',tags:['Saraswati','Wisdom','Students'],
+  devanagari:'या कुन्देन्दुतुषारहारधवला या शुभ्रवस्त्रावृता\nया वीणावरदण्डमण्डितकरा या श्वेतपद्मासना।\nया ब्रह्माच्युतशंकरप्रभृतिभिर्देवैः सदा वन्दिता\nसा मां पातु सरस्वती भगवती निःशेषजाड्यापहा॥',
+  roman:'Yā Kundenduthuṣārahāradhavalā Yā Śubhravastrāvṛtā\nYā Vīṇāvaradaṇḍamaṇḍitakarā Yā Śvetapadmāsanā\nYā Brahmācyutaśaṅkaraprabhṛtibhir Devaiḥ Sadā Vanditā\nSā Māṃ Pātu Sarasvatī Bhagavatī Niḥśeṣajāḍyāpahā',
+  meaning:'She who is as white as the kunda flower, snow and moonlight, who is dressed in pure white, whose hands are adorned with the vina and the boon-granting gesture, who is seated on a white lotus — she who is always worshipped by Brahma, Vishnu, Shiva and other gods — may that Goddess Saraswati protect me and remove all my dullness.'},
+  {id:'s7',name:'Lakshmi Ashtotra',deity:'Lakshmi',type:'Ashtottara',tags:['Lakshmi','Prosperity','Friday'],
+  devanagari:'नमस्ते सर्वदेवानां वरदे कमलालये।\nविष्णुपत्नि नमस्तुभ्यं पादस्पर्शं क्षमस्व मे॥\nसर्वमंगलमांगल्ये शिवे सर्वार्थसाधिके।\nशरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते॥',
+  roman:'Namaste Sarvadevānāṃ Varade Kamalālaye\nViṣṇupatnī Namastubhyaṃ Pādasparsaṃ Kṣamasva Me\nSarvaMaṅgalamāṃgalye Śive Sarvārthasādhike\nŚaraṇye Tryambake Gauri Nārāyaṇi Namo\'stu Te',
+  meaning:'Salutations to you, O bestower of boons to all gods, O goddess who dwells in the lotus! O consort of Vishnu, salutations to you — please forgive me for touching your feet. O auspicious one who bestows all good things, O Shiva, O accomplisher of all goals, O refuge of all, O three-eyed Gauri — salutations to you, O Narayani!'},
+  {id:'s8',name:'Durga Saptashati Beej',deity:'Durga',type:'Navratri',tags:['Durga','Navratri','Protection'],
+  devanagari:'नमो देव्यै महादेव्यै शिवायै सततं नमः।\nनमः प्रकृत्यै भद्रायै नियताः प्रणताः स्म ताम्॥\nरौद्रायै नमो नित्यायै गौर्यै धात्र्यै नमो नमः।\nज्योत्स्नायै चेन्दुरूपिण्यै सुखायै सततं नमः॥',
+  roman:'Namo Devyai Mahādevyai Śivāyai Satataṃ Namaḥ\nNamaḥ Prakṛtyai Bhadrāyai Niyatāḥ Praṇatāḥ Sma Tām\nRaudrāyai Namo Nityāyai Gauryai Dhātryai Namo Namaḥ\nJyotsnāyai Cendurūpiṇyai Sukhāyai Satataṃ Namaḥ',
+  meaning:'Salutations always to the Goddess, the great Goddess; salutations always to the auspicious one; salutations to Nature, the beneficent — we bow to her always. Salutations to the fierce one, the eternal one, to Gauri and to the sustainer; salutations again and again. Salutations to the goddess of moonlight, to her who is moonlight itself, to the one who grants happiness, salutations always.'},
+  {id:'s9',name:'Hanuman Chalisa',deity:'Hanuman',type:'Chalisa',tags:['Hanuman','Tuesday','Courage'],
+  devanagari:'श्रीगुरु चरन सरोज रज निज मन मुकुर सुधारि।\nबरनउँ रघुबर बिमल जसु जो दायकु फल चारि॥\nबुद्धिहीन तनु जानिके सुमिरौं पवन-कुमार।\nबल बुद्धि विद्या देहु मोहि हरहु कलेस विकार॥',
+  roman:'Śrī Guru Carana Saroja Raja Nija Mana Mukura Sudhāri\nBaranauṃ Raghubara Bimala Jasu Jo Dāyaku Phala Cāri\nBuddhihīna Tanu Jānike Sumirauṃ Pavana-Kumāra\nBala Buddhi Vidyā Dehu Mohi Harahu Kalesa Vikāra',
+  meaning:'Cleansing the mirror of my mind with the dust from the feet of my Guru, I describe the pure glory of Raghubar which bestows the four fruits of life. Knowing my body to be devoid of intelligence, I remember Hanuman, son of Pawan. Grant me strength, wisdom, and knowledge; remove my afflictions and shortcomings.'},
+  {id:'s10',name:'Navagraha Stotra',deity:'Navagraha',type:'Stotra',tags:['Planets','Protection','Saturday'],
+  devanagari:'ब्रह्मा मुरारिस्त्रिपुरान्तकारी\nभानुः शशी भूमिसुतो बुधश्च।\nगुरुश्च शुक्रः शनिराहुकेतवः\nकुर्वन्तु सर्वे मम सुप्रभातम्॥',
+  roman:'Brahmā Murāris Tripurāntakārī\nBhānuḥ Śaśī Bhūmisuto Budhaśca\nGuruśca Śukraḥ Śanirāhuketavaḥ\nKurvantu Sarve Mama Suprabhātam',
+  meaning:'Brahma, Murari (Vishnu), Shankara (destroyer of Tripura), the Sun, the Moon, the son of Earth (Mars), Mercury, Jupiter, Venus, Saturn, Rahu and Ketu — may all of them make my morning auspicious.'},
+];
+
+// Verses for chant room
+const CHANT_VERSES=[
+  {d:'विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः।\nभूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः॥',r:'Vishvam Vishṇur-Vashaṭkāro Bhūta-Bhavya-Bhavat-Prabhuḥ...'},
+  {d:'पूतात्मा परमात्मा च मुक्तानां परमा गतिः।\nअव्ययः पुरुषः साक्षी क्षेत्रज्ञोऽक्षर एव च॥',r:'Pūtātmā Paramātmā ca Muktānāṃ Paramā Gatiḥ...'},
+  {d:'योगो योगविदां नेता प्रधानपुरुषेश्वरः।\nनारसिंहवपुः श्रीमान् केशवः पुरुषोत्तमः॥',r:'Yogo Yogavidāṃ Netā Pradhāna-Puruṣeśvaraḥ...'},
+  {d:'सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः।\nसम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः॥',r:'Sarvaḥ Śarvaḥ Śivaḥ Sthāṇur Bhūtādir Nidhir-Avyayaḥ...'},
+  {d:'स्वयम्भूः शम्भुरादित्यः पुष्कराक्षो महास्वनः।\nअनादिनिधनो धाता विधाता धातुरुत्तमः॥',r:'Svayambhūḥ Śambhur-Ādityaḥ Puṣkarākṣo Mahāsvanaḥ...'},
+  {d:'अप्रमेयो हृषीकेशः पद्मनाभोऽमरप्रभुः।\nविश्वकर्मा मनुस्त्वष्टा स्थविष्ठः स्थविरो ध्रुवः॥',r:'Aprameyaḥ Hṛṣīkeśaḥ Padmanābho-Amaraprabhuḥ...'},
+];
+
+const CHANT_SESSIONS=[
+  {id:'cs1',name:'Vishnu Sahasranamam',verses:CHANT_VERSES},
+  {id:'cs2',name:'Gayatri Mantra',verses:[{d:'ॐ भूर्भुवः स्वः।\nतत्सवितुर्वरेण्यं',r:'Om Bhūr-Bhuvaḥ Svaḥ Tat-Savitor-Vareṇyaṃ...'},{d:'भर्गो देवस्य धीमहि।\nधियो यो नः प्रचोदयात्॥',r:'Bhargo Devasya Dhīmahi Dhiyo Yo Naḥ Pracodayāt'},{d:'ॐ भूर्भुवः स्वः। (2nd round)\nतत्सवितुर्वरेण्यं',r:'Om Bhūr-Bhuvaḥ Svaḥ (Repeat)...'}]},
+  {id:'cs3',name:'Mahamrityunjaya',verses:[{d:'ॐ त्र्यम्बकं यजामहे\nसुगन्धिं पुष्टिवर्धनम्।',r:'Oṃ Tryambakaṃ Yajāmahe Sugandhinṃ Puṣṭivardhanaṃ'},{d:'उर्वारुकमिव बन्धनान्\nमृत्योर्मुक्षीय माऽमृतात्॥',r:'Urvārukamiva Bandhanān Mṛtyor Mukṣīya Māmṛtāt'},{d:'ॐ त्र्यम्बकं यजामहे (2nd time)\nसुगन्धिं पुष्टिवर्धनम्।',r:'Repeat: Oṃ Tryambakaṃ Yajāmahe...'}]},
+  {id:'cs4',name:'Hanuman Chalisa',verses:[{d:'श्रीगुरु चरन सरोज रज\nनिज मन मुकुर सुधारि।',r:'Śrī Guru Carana Saroja Raja Nija Mana Mukura Sudhāri'},{d:'बरनउँ रघुबर बिमल जसु\nजो दायकु फल चारि॥',r:'Baranaum Raghubara Bimala Jasu Jo Dayaku Phala Chari'},{d:'बुद्धिहीन तनु जानिके\nसुमिरौं पवन-कुमार।',r:'Buddhihin Tanu Janike Sumiraum Pavana-Kumar...'}]},
+  {id:'cs5',name:'Ganesha Vandana',verses:[{d:'वक्रतुण्ड महाकाय\nसूर्यकोटि समप्रभ।',r:'Vakratuṇḍa Mahākāya Sūryakoṭi Samaprabha'},{d:'निर्विघ्नं कुरु मे देव\nसर्वकार्येषु सर्वदा॥',r:'Nirvighnaṃ Kuru Me Deva Sarvakāryeṣu Sarvadā'},{d:'शुक्लाम्बरधरं विष्णुं\nशशिवर्णं चतुर्भुजम्।',r:'Śuklāmbaradharaṃ Viṣṇuṃ Śaśivarṇaṃ Caturbhujam'}]},
+  {id:'cs6',name:'Shiva Panchakshara',verses:[{d:'नागेन्द्रहाराय त्रिलोचनाय\nभस्माङ्गरागाय महेश्वराय।',r:'Nāgendrahārāya Trilocanāya Bhasmāṅgarāgāya Maheśvarāya'},{d:'नित्याय शुद्धाय दिगम्बराय\nतस्मै नकाराय नमः शिवाय॥',r:'Nityāya Śuddhāya Digambarāya Tasmai Nakārāya Namaḥ Śivāya'},{d:'ॐ नमः शिवाय।\nॐ नमः शिवाय।',r:'Om Namaḥ Śivāya... Om Namaḥ Śivāya...'}]},
+];
+
+// FORUMS data
+const FORUMS_DEF=[
+  {id:'cooking',icon:'🍳',name:'Cooking & Recipes',desc:'Traditional Brahmin vegetarian recipes, festival cooking & tips'},
+  {id:'religious',icon:'🕉️',name:'Religious Learning',desc:'Vedas, Upanishads, Puranas, rituals & spiritual guidance'},
+  {id:'travel',icon:'✈️',name:'Travel & Tirth Yatras',desc:'Temple travels, senior-friendly pilgrimages & travel tips'},
+  {id:'grandparenting',icon:'👶',name:'Grand Parenting',desc:'Bonding with grandchildren, values, parenting advice'},
+  {id:'stories',icon:'📚',name:'Stories for Grandkids',desc:'Puranic tales, Panchatantra, moral stories to share'},
+  {id:'finance',icon:'💰',name:'Personal Finance',desc:'Retirement planning, pension, FD/MF advice for seniors'},
+  {id:'kolam',icon:'🌸',name:'Kolam & Arts',desc:'Share kolam designs, rangoli patterns, traditional arts'},
+  {id:'chitchat',icon:'☕',name:'Chit Chat Corner',desc:'Casual conversations, humour, poetry & daily musings'},
+  {id:'meetups',icon:'📅',name:'Local Meet-Ups',desc:'Organize city-based in-person gatherings & satsangs'},
+  {id:'health',icon:'🏥',name:'Health & Wellness',desc:'Yoga, Ayurveda, senior health tips & wellness discussions'},
+];
+
+const CITIES_DEF=[
+  {name:'Chennai',color:'#E53935',members:384,icon:'🌊'},
+  {name:'Bengaluru',color:'#8E24AA',members:291,icon:'🌿'},
+  {name:'Mumbai',color:'#1565C0',members:247,icon:'🌃'},
+  {name:'Hyderabad',color:'#2E7D32',members:198,icon:'💠'},
+  {name:'Pune',color:'#F57F17',members:167,icon:'🏔️'},
+  {name:'Mysuru',color:'#00695C',members:143,icon:'🏰'},
+  {name:'Coimbatore',color:'#AD1457',members:121,icon:'🌄'},
+  {name:'Delhi/NCR',color:'#4527A0',members:112,icon:'🏛️'},
+  {name:'Kolkata',color:'#00838F',members:98,icon:'🎭'},
+  {name:'Ahmedabad',color:'#E65100',members:87,icon:'🦁'},
+  {name:'Kochi',color:'#558B2F',members:76,icon:'🌴'},
+  {name:'Mangaluru',color:'#6A1B9A',members:64,icon:'🐚'},
+  {name:'Nagpur',color:'#827717',members:58,icon:'🌺'},
+  {name:'Kolhapur',color:'#0277BD',members:52,icon:'⛩️'},
+  {name:'Tirupati',color:'#BF360C',members:89,icon:'🛕'},
+  {name:'Madurai',color:'#1B5E20',members:74,icon:'🌿'},
+  {name:'USA/Canada',color:'#1A237E',members:134,icon:'🌎'},
+  {name:'UK/Europe',color:'#880E4F',members:67,icon:'🌍'},
+  {name:'Australia',color:'#01579B',members:43,icon:'🌏'},
+];
+
+// Simulated participants for chant room
+const SIM_PARTICIPANTS=[
+  {name:'Vasudha K.',city:'Chennai',icon:'👩‍🦳',color:'#E53935'},
+  {name:'Raghunathan I.',city:'Bengaluru',icon:'👨‍🦳',color:'#1565C0'},
+  {name:'Subbulakshmi S.',city:'Hyderabad',icon:'👩',color:'#2E7D32'},
+  {name:'Krishnaswamy B.',city:'Mumbai',icon:'👴',color:'#6A1B9A'},
+  {name:'Padmavathi R.',city:'Mysuru',icon:'👵',color:'#AD1457'},
+  {name:'Seetha R.',city:'Coimbatore',icon:'👩‍🦱',color:'#F57F17'},
+];
+
+// ═══════════════════════════════════════════════════════════
+// NAVIGATION & ROUTING
+// ═══════════════════════════════════════════════════════════
+
+function showSection(id,btnEl){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  const sec=document.getElementById('sec-'+id);
+  if(sec){sec.classList.add('active')}
+  if(btnEl)btnEl.classList.add('active');
+  // Render section-specific content
+  if(id==='forums'){renderForumsPage()}
+  if(id==='members'){renderMembers()}
+  if(id==='events'){renderEvents()}
+  if(id==='cities'){renderCities()}
+  if(id==='files'){renderFiles()}
+  if(id==='shlokas'){renderShlokas()}
+  if(id==='profile'){renderProfile()}
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// ═══════════════════════════════════════════════════════════
+// AUTH SYSTEM
+// ═══════════════════════════════════════════════════════════
+
+function openAuth(mode='login'){
+  const c=document.getElementById('authContent');
+  if(currentUser){
+    c.innerHTML=`
+      <div class="modal-title">🙏 Welcome back!</div>
+      <div class="text-center" style="padding:20px">
+        <div style="font-size:60px;margin-bottom:16px">${currentUser.avatar||'🙏'}</div>
+        <div style="font-size:20px;font-weight:700;color:var(--maroon)">${currentUser.name}</div>
+        <div style="font-size:14px;color:#888;margin:4px 0">${currentUser.city} · ${currentUser.gotra} Gotra</div>
+        <div class="badge-green badge" style="margin-top:8px">Member since ${new Date(currentUser.joined).toLocaleDateString('en-IN',{month:'long',year:'numeric'})}</div>
+        <div style="margin-top:20px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-primary" onclick="closeModal('authModal');showSection('profile')">👤 My Profile</button>
+          <button class="btn btn-ghost btn-sm" onclick="logout()">🚪 Logout</button>
+        </div>
+      </div>`;
+  } else {
+    const isLogin=mode==='login';
+    c.innerHTML=`
+      <div class="modal-title">${isLogin?'🔑 Welcome Back':'🙏 Join the Community'}</div>
+      ${!isLogin?`
+      <div class="form-group"><label class="form-label">Full Name</label><input class="form-input" id="regName" placeholder="e.g. Vasudha Krishnamurthy"></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div class="form-group"><label class="form-label">City</label><select class="form-input" id="regCity">
+          ${CITIES_DEF.map(c=>`<option value="${c.name}">${c.name}</option>`).join('')}</select></div>
+        <div class="form-group"><label class="form-label">Gotra</label><select class="form-input" id="regGotra">
+          <option>Bharadwaja</option><option>Kashyapa</option><option>Atreya</option><option>Vatsa</option><option>Kaundinya</option><option>Vishwamitra</option><option>Harita</option><option>Parasara</option><option>Jamadagni</option><option>Gautama</option><option>Vasishtha</option><option>Shandilya</option></select></div>
+      </div>` :''}
+      <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" id="authEmail" type="email" placeholder="yourname@email.com"></div>
+      ${isLogin?'':'<div class="form-group"><label class="form-label">Age (should be 55+)</label><input class="form-input" id="regAge" type="number" placeholder="e.g. 68" min="55" max="100"></div>'}
+      <button class="btn btn-primary w-full" style="justify-content:center" onclick="${isLogin?'doLogin()':'doRegister()'}">
+        ${isLogin?'🔑 Login with Email':'🙏 Join the Samudaya'}
+      </button>
+      <div style="text-align:center;margin-top:14px;font-size:14px;color:#888">
+        ${isLogin?`New here? <span style="color:var(--saffron);cursor:pointer;font-weight:700" onclick="openAuth('register')">Create account →</span>`
+        :`Already a member? <span style="color:var(--saffron);cursor:pointer;font-weight:700" onclick="openAuth('login')">Login →</span>`}
+      </div>`;
+  }
+  document.getElementById('authModal').classList.add('open');
+}
+
+function doLogin(){
+  const email=document.getElementById('authEmail')?.value?.trim();
+  if(!email){toast('Please enter your email address','error');return}
+  const members=DB.getArr('members');
+  let user=members.find(m=>m.email===email);
+  if(!user){
+    // Auto-create simple guest profile for demo
+    user={id:'u'+Date.now(),name:email.split('@')[0].replace(/[._]/g,' ').replace(/\b\w/g,c=>c.toUpperCase()),
+      city:'Chennai',gotra:'Bharadwaja',email,avatar:'🙏',color:'#7B1F1F',joined:Date.now(),online:true};
+    members.push(user);DB.set('members',members);
+  }
+  currentUser=user;DB.set('currentUser',user);
+  updateHeaderUser();closeModal('authModal');toast(`Welcome back, ${user.name}! 🙏`);
+}
+
+function doRegister(){
+  const name=document.getElementById('regName')?.value?.trim();
+  const email=document.getElementById('authEmail')?.value?.trim();
+  const city=document.getElementById('regCity')?.value;
+  const gotra=document.getElementById('regGotra')?.value;
+  const age=parseInt(document.getElementById('regAge')?.value||'65');
+  if(!name||!email){toast('Please fill in all fields','error');return}
+  if(age<55){toast('This community is for senior citizens (55+)','error');return}
+  const avatars=['🧓','👴','👵','🧑‍🦳','👨‍🦳','👩‍🦳'];
+  const colors=['#E53935','#1565C0','#2E7D32','#6A1B9A','#AD1457','#F57F17','#00695C'];
+  const newUser={id:'u'+Date.now(),name,email,city,gotra,avatar:avatars[Math.floor(Math.random()*avatars.length)],
+    color:colors[Math.floor(Math.random()*colors.length)],joined:Date.now(),online:true,age};
+  const members=DB.getArr('members');members.push(newUser);DB.set('members',members);
+  currentUser=newUser;DB.set('currentUser',newUser);
+  updateHeaderUser();closeModal('authModal');toast(`Welcome to the Samudaya, ${name}! 🙏 Namaskaram!`);
+  renderStats();
+}
+
+function logout(){
+  currentUser=null;DB.set('currentUser',null);
+  updateHeaderUser();closeModal('authModal');
+  document.getElementById('headerAv').textContent='🙏';
+  document.getElementById('headerName').textContent='Guest';
+  document.getElementById('headerBtns').innerHTML=`<button class="btn btn-primary" style="padding:8px 18px;font-size:14px" onclick="openAuth('login')">🔑 Login / Join</button>`;
+  toast('Logged out. Namaskaram! 🙏');
+}
+
+function updateHeaderUser(){
+  if(!currentUser)return;
+  document.getElementById('headerAv').textContent=currentUser.avatar||'🙏';
+  document.getElementById('headerName').textContent=currentUser.name;
+  document.getElementById('headerBtns').innerHTML=`
+    <button class="btn btn-primary" style="padding:8px 18px;font-size:14px" onclick="openNewPostModal()">✍️ New Post</button>
+    <button class="btn btn-outline" style="padding:8px 14px;font-size:13px" onclick="openAuth()">⚙️ Profile</button>`;
+}
+
+function closeModal(id){document.getElementById(id).classList.remove('open')}
+
+// ═══════════════════════════════════════════════════════════
+// HOME PAGE RENDERING
+// ═══════════════════════════════════════════════════════════
+
+function renderHome(){
+  // Today's shloka (rotates daily)
+  const dayIdx=new Date().getDay()%SHLOKAS.length;
+  const sh=SHLOKAS[dayIdx];
+  document.getElementById('todayShloka').innerHTML=`
+    <div class="shloka-card">
+      <div class="shloka-label">🌅 Shloka of the Day — ${sh.name}</div>
+      <div class="shloka-devanagari">${sh.devanagari.split('\n').join('<br>')}</div>
+      <div class="shloka-roman">${sh.roman.split('\n').join('<br>')}</div>
+      <div class="shloka-meaning"><strong>Meaning:</strong> ${sh.meaning}</div>
+      <div class="flex gap-2 mt-3">
+        <button class="btn-sm btn-saffron" onclick="showSection('chant')">🎵 Chant Now</button>
+        <button class="btn-sm btn-ghost" onclick="showSection('shlokas')">📖 Full Library</button>
+        <button class="btn-sm btn-ghost" onclick="showSection('files')">📥 Download PDF</button>
+      </div>
+    </div>`;
+
+  // Forums grid on home
+  const fg=document.getElementById('forumsGrid');
+  if(fg){
+    const posts=DB.getArr('posts');
+    fg.innerHTML=FORUMS_DEF.map(f=>{
+      const cnt=posts.filter(p=>p.forumId===f.id).length;
+      return `<div class="forum-tile" onclick="openForum('${f.id}')">
+        <div class="forum-icon">${f.icon}</div>
+        <div><div class="forum-name">${f.name}</div>
+        <div class="forum-desc">${f.desc}</div>
+        <div class="forum-count">${cnt} posts</div></div>
+      </div>`;
+    }).join('');
+  }
+
+  // Recent posts
+  const rp=document.getElementById('recentPosts');
+  if(rp){
+    const posts=DB.getArr('posts').sort((a,b)=>b.timestamp-a.timestamp).slice(0,5);
+    rp.innerHTML=posts.length?posts.map(p=>renderPostCard(p,true)).join(''):
+      `<div style="text-align:center;padding:20px;color:#aaa">No posts yet. Be the first to share! 🙏</div>`;
+  }
+
+  // Live subtext
+  const m=DB.getArr('members');
+  document.getElementById('liveSubtext').textContent=`Join ${m.filter(x=>x.online).length} members chanting together right now`;
+  document.getElementById('liveCount').textContent=m.filter(x=>x.online).length;
+  document.getElementById('fileCount').textContent=DB.getArr('uploadedFiles').length;
+  document.getElementById('memberCount').textContent=m.length;
+}
+
+function renderPostCard(p,compact=false){
+  const forum=FORUMS_DEF.find(f=>f.id===p.forumId)||{icon:'💬',name:'Forum'};
+  const liked=currentUser&&p.likes&&p.likes.includes(currentUser.id);
+  return `<div class="post-card">
+    <div class="post-header">
+      <div class="post-av" style="background:${p.color||'#7B1F1F'}">${p.avatar||'🙏'}</div>
+      <div class="post-meta-top">
+        <div class="post-author">${p.author}</div>
+        <div class="post-info">${forum.icon} ${forum.name} · ${p.city||''} · ${timeAgo(p.timestamp)}</div>
+      </div>
+    </div>
+    <div class="post-title" onclick="openForum('${p.forumId}')">${p.title}</div>
+    <div class="post-body">${compact&&p.body.length>200?p.body.substring(0,200)+'…':p.body}</div>
+    <div class="post-actions">
+      <button class="post-action ${liked?'liked':''}" onclick="toggleLike('${p.id}',this)">
+        ${liked?'❤️':'🤍'} ${(p.likes||[]).length} Likes
+      </button>
+      <button class="post-action" onclick="openForum('${p.forumId}','${p.id}')">💬 ${(p.replies||[]).length} Replies</button>
+      <button class="post-action" onclick="sharePost('${p.id}')">↗️ Share</button>
+      ${currentUser&&currentUser.id===p.authorId?`<button class="post-action" onclick="deletePost('${p.id}')">🗑️ Delete</button>`:''}
+    </div>
+  </div>`;
+}
+
+// ═══════════════════════════════════════════════════════════
+// FORUMS
+// ═══════════════════════════════════════════════════════════
+
+function renderForumsPage(){
+  const posts=DB.getArr('posts');
+  const fg=document.getElementById('forumsGrid2');
+  fg.innerHTML=FORUMS_DEF.map(f=>{
+    const cnt=posts.filter(p=>p.forumId===f.id).length;
+    return `<div class="forum-tile" onclick="openForum('${f.id}')">
+      <div class="forum-icon">${f.icon}</div>
+      <div><div class="forum-name">${f.name}</div>
+      <div class="forum-desc">${f.desc}</div>
+      <div class="forum-count">${cnt} posts</div></div>
+    </div>`;
+  }).join('');
+  document.getElementById('forumsIndex').style.display='block';
+  document.getElementById('forumDetail').style.display='none';
+}
+
+function openForum(forumId,highlightPostId){
+  showSection('forums');
+  const forum=FORUMS_DEF.find(f=>f.id===forumId)||{icon:'💬',name:'Forum',id:forumId};
+  document.getElementById('forumsIndex').style.display='none';
+  document.getElementById('forumDetail').style.display='block';
+  const posts=DB.getArr('posts').filter(p=>p.forumId===forumId).sort((a,b)=>{
+    if(a.pinned&&!b.pinned)return -1;if(!a.pinned&&b.pinned)return 1;
+    return b.timestamp-a.timestamp;
+  });
+  let html=`
+    <div style="margin-bottom:16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+      <span style="font-size:36px">${forum.icon}</span>
+      <div><div style="font-family:'Cinzel Decorative',serif;font-size:18px;color:var(--maroon)">${forum.name}</div>
+      <div style="font-size:13px;color:#888">${posts.length} posts</div></div>
+    </div>
+    <div class="new-post-form mb-3">
+      <div style="font-family:'Cinzel Decorative',serif;font-size:13px;color:var(--maroon);margin-bottom:14px">✍️ Start a New Discussion</div>
+      <div class="form-group"><label class="form-label">Title</label>
+        <input class="form-input" id="np-title" placeholder="What would you like to share?"></div>
+      <div class="form-group"><label class="form-label">Your Message</label>
+        <textarea class="form-input" id="np-body" rows="4" placeholder="Share your thoughts, recipes, experiences, questions…" style="resize:vertical"></textarea></div>
+      <button class="btn btn-primary" onclick="createPost('${forumId}')">📝 Post to ${forum.name}</button>
+    </div>
+    ${posts.length?posts.map(p=>renderFullPost(p)).join(''):`<div class="card"><div class="card-body" style="text-align:center;padding:30px;color:#aaa">No posts yet in this forum. Be the first to share! 🙏</div></div>`}`;
+  document.getElementById('forumDetailContent').innerHTML=html;
+  if(highlightPostId){setTimeout(()=>{const el=document.getElementById('post-'+highlightPostId);if(el)el.scrollIntoView({behavior:'smooth',block:'center'})},300)}
+}
+
+function renderFullPost(p){
+  const liked=currentUser&&p.likes&&p.likes.includes(currentUser.id);
+  const replies=p.replies||[];
+  return `<div class="post-card" id="post-${p.id}">
+    ${p.pinned?`<div class="badge mb-2">📌 Pinned</div>`:''}
+    <div class="post-header">
+      <div class="post-av" style="background:${p.color||'#7B1F1F'}">${p.avatar||'🙏'}</div>
+      <div class="post-meta-top">
+        <div class="post-author">${p.author}</div>
+        <div class="post-info">${p.city||''} · ${timeAgo(p.timestamp)}</div>
+      </div>
+    </div>
+    <div class="post-title">${p.title}</div>
+    <div class="post-body">${p.body}</div>
+    <div class="post-actions">
+      <button class="post-action ${liked?'liked':''}" onclick="toggleLike('${p.id}',this)">
+        ${liked?'❤️':'🤍'} ${(p.likes||[]).length} Likes
+      </button>
+      <button class="post-action" onclick="toggleReplyForm('${p.id}')">💬 Reply (${replies.length})</button>
+      ${currentUser&&currentUser.id===p.authorId?`<button class="post-action" onclick="deletePost('${p.id}')">🗑️ Delete</button>`:''}
+    </div>
+    ${replies.length?`<div style="margin-top:14px;padding-left:16px;border-left:3px solid var(--bdr)">
+      ${replies.map(r=>`<div style="padding:10px 0;border-bottom:1px solid rgba(212,175,55,.12)">
+        <div class="flex gap-2 items-center mb-2">
+          <div class="post-av" style="background:${r.color||'#555'};width:32px;height:32px;font-size:13px">${r.avatar||'🙏'}</div>
+          <span style="font-weight:700;font-size:14px;color:var(--maroon)">${r.author}</span>
+          <span style="font-size:11px;color:#aaa">${timeAgo(r.timestamp)}</span>
+        </div>
+        <div style="font-size:15px;color:#444;line-height:1.6;padding-left:40px">${r.body}</div>
+      </div>`).join('')}
+    </div>`:''}
+    <div class="reply-form mt-2" id="reply-form-${p.id}" style="display:none">
+      <textarea class="reply-input" id="reply-text-${p.id}" placeholder="Write your reply… 🙏" rows="3"></textarea>
+      <div class="flex gap-2 mt-2">
+        <button class="btn-sm btn-saffron" onclick="submitReply('${p.id}')">Reply 🙏</button>
+        <button class="btn-sm btn-ghost" onclick="toggleReplyForm('${p.id}')">Cancel</button>
+      </div>
+    </div>
+  </div>`;
+}
+
+function closeForumDetail(){renderForumsPage()}
+
+function createPost(forumId){
+  if(!currentUser){openAuth();toast('Please login to post','error');return}
+  const title=document.getElementById('np-title')?.value?.trim();
+  const body=document.getElementById('np-body')?.value?.trim();
+  if(!title||!body){toast('Please enter both title and message','error');return}
+  const post={id:'p'+Date.now(),forumId,authorId:currentUser.id,author:currentUser.name,
+    avatar:currentUser.avatar,color:currentUser.color,city:currentUser.city,
+    title,body,likes:[],replies:[],timestamp:Date.now()};
+  DB.pushTo('posts',post);
+  toast('Post shared successfully! 🙏');
+  openForum(forumId);
+  renderStats();renderHome();
+}
+
+function toggleLike(postId,btn){
+  if(!currentUser){openAuth();return}
+  const posts=DB.getArr('posts');
+  const p=posts.find(x=>x.id===postId);if(!p)return;
+  if(!p.likes)p.likes=[];
+  const idx=p.likes.indexOf(currentUser.id);
+  if(idx>-1){p.likes.splice(idx,1);btn.classList.remove('liked');btn.innerHTML=`🤍 ${p.likes.length} Likes`}
+  else{p.likes.push(currentUser.id);btn.classList.add('liked');btn.innerHTML=`❤️ ${p.likes.length} Likes`}
+  DB.set('posts',posts);
+}
+
+function toggleReplyForm(postId){
+  const f=document.getElementById('reply-form-'+postId);
+  if(f)f.style.display=f.style.display==='none'?'block':'none';
+}
+
+function submitReply(postId){
+  if(!currentUser){openAuth();return}
+  const text=document.getElementById('reply-text-'+postId)?.value?.trim();
+  if(!text){toast('Please write a reply','error');return}
+  const posts=DB.getArr('posts');
+  const p=posts.find(x=>x.id===postId);if(!p)return;
+  if(!p.replies)p.replies=[];
+  p.replies.push({id:'r'+Date.now(),authorId:currentUser.id,author:currentUser.name,
+    avatar:currentUser.avatar,color:currentUser.color,body:text,timestamp:Date.now()});
+  DB.set('posts',posts);
+  toast('Reply posted! 🙏');
+  // Re-render the post
+  const el=document.getElementById('post-'+postId);
+  if(el)el.outerHTML=renderFullPost(p);
+  renderStats();
+}
+
+function deletePost(postId){
+  if(!confirm('Delete this post?'))return;
+  const posts=DB.getArr('posts').filter(p=>p.id!==postId);
+  DB.set('posts',posts);toast('Post deleted');
+  renderHome();renderForumsPage();renderStats();
+}
+
+function sharePost(postId){
+  navigator.clipboard?.writeText(window.location.href+'#post-'+postId).catch(()=>{});
+  toast('Post link copied to clipboard! 📋');
+}
+
+function openNewPostModal(){
+  if(!currentUser){openAuth();return}
+  const c=document.getElementById('authContent');
+  c.innerHTML=`<div class="modal-title">✍️ Create New Post</div>
+    <div class="form-group"><label class="form-label">Forum</label>
+      <select class="form-input" id="npModal-forum">
+        ${FORUMS_DEF.map(f=>`<option value="${f.id}">${f.icon} ${f.name}</option>`).join('')}
+      </select></div>
+    <div class="form-group"><label class="form-label">Title</label>
+      <input class="form-input" id="npModal-title" placeholder="What would you like to share?"></div>
+    <div class="form-group"><label class="form-label">Message</label>
+      <textarea class="form-input" id="npModal-body" rows="5" placeholder="Share your thoughts, recipes, experiences…" style="resize:vertical"></textarea></div>
+    <button class="btn btn-primary w-full" style="justify-content:center" onclick="submitNewPostModal()">📝 Post to Community</button>`;
+  document.getElementById('authModal').classList.add('open');
+}
+
+function submitNewPostModal(){
+  const forumId=document.getElementById('npModal-forum')?.value;
+  const title=document.getElementById('npModal-title')?.value?.trim();
+  const body=document.getElementById('npModal-body')?.value?.trim();
+  if(!title||!body){toast('Please fill all fields','error');return}
+  const post={id:'p'+Date.now(),forumId,authorId:currentUser.id,author:currentUser.name,
+    avatar:currentUser.avatar,color:currentUser.color,city:currentUser.city,
+    title,body,likes:[],replies:[],timestamp:Date.now()};
+  DB.pushTo('posts',post);
+  closeModal('authModal');toast('Post shared! 🙏');
+  renderHome();renderStats();
+}
+
+// ═══════════════════════════════════════════════════════════
+// SHLOKA LIBRARY
+// ═══════════════════════════════════════════════════════════
+
+function renderShlokas(filter=''){
+  const list=SHLOKAS.filter(s=>!filter||s.name.toLowerCase().includes(filter.toLowerCase())||s.deity.toLowerCase().includes(filter.toLowerCase())||s.tags.some(t=>t.toLowerCase().includes(filter.toLowerCase())));
+  document.getElementById('shlokaDetail').style.display='none';
+  document.getElementById('shlokaList').innerHTML=list.map(s=>`
+    <div class="shloka-item" onclick="showShlokaDetail('${s.id}')">
+      <div class="shloka-item-title">${s.name}</div>
+      <div class="shloka-item-preview">${s.devanagari.split('\n')[0]}…</div>
+      <div class="shloka-item-tags">
+        <span class="tag">${s.deity}</span>
+        <span class="tag">${s.type}</span>
+        ${s.tags.map(t=>`<span class="tag">${t}</span>`).join('')}
+        <button class="btn-sm btn-saffron" style="padding:2px 10px;font-size:11px;margin-left:auto" onclick="event.stopPropagation();chantShloka('${s.id}')">🎵 Chant</button>
+      </div>
+    </div>`).join('')||`<div style="text-align:center;padding:30px;color:#aaa">No shlokas found for "${filter}"</div>`;
+}
+
+function showShlokaDetail(id){
+  const s=SHLOKAS.find(x=>x.id===id);if(!s)return;
+  document.getElementById('shlokaDetail').style.display='block';
+  document.getElementById('shlokaList').style.display='none';
+  document.getElementById('shlokaDetail').innerHTML=`
+    <div class="shloka-detail">
+      <button class="back-btn" onclick="document.getElementById('shlokaDetail').style.display='none';document.getElementById('shlokaList').style.display='block'">← All Shlokas</button>
+      <div style="margin-top:14px">
+        <div class="shloka-label">${s.deity} · ${s.type}</div>
+        <div style="font-family:'Cinzel Decorative',serif;font-size:20px;color:var(--maroon);margin-bottom:16px">${s.name}</div>
+        <div class="shloka-devanagari" style="font-size:24px;margin-bottom:16px">${s.devanagari.split('\n').join('<br>')}</div>
+        <div style="background:var(--parchment);border-radius:10px;padding:16px;margin-bottom:16px">
+          <div style="font-size:12px;font-weight:700;color:var(--saffron);letter-spacing:1px;margin-bottom:8px">TRANSLITERATION</div>
+          <div class="shloka-roman" style="font-size:17px">${s.roman.split('\n').join('<br>')}</div>
+        </div>
+        <div style="background:var(--pale-gold);border-radius:10px;padding:16px;border:1px solid var(--bdr)">
+          <div style="font-size:12px;font-weight:700;color:var(--saffron);letter-spacing:1px;margin-bottom:8px">MEANING</div>
+          <div style="font-size:16px;color:var(--mid);line-height:1.8">${s.meaning}</div>
+        </div>
+        <div class="flex gap-2 mt-3" style="flex-wrap:wrap">
+          <button class="btn btn-primary" onclick="chantShloka('${s.id}')">🎵 Chant This Now</button>
+          <button class="btn-sm btn-ghost" onclick="addToFavorites('${s.id}')">⭐ Save</button>
+          <button class="btn-sm btn-ghost" onclick="sharePost('${s.id}')">↗️ Share</button>
+        </div>
+      </div>
+    </div>`;
+}
+
+function searchShlokas(q){renderShlokas(q)}
+
+function chantShloka(id){
+  const idx=CHANT_SESSIONS.findIndex((_,i)=>SHLOKAS[i]?.id===id||(i<CHANT_SESSIONS.length&&CHANT_SESSIONS[i].name===SHLOKAS.find(s=>s.id===id)?.name));
+  const sel=document.getElementById('shlokaSelect');
+  if(sel&&idx>=0)sel.value=idx;
+  showSection('chant');
+  if(idx>=0)updateChantSession(idx);
+}
+
+function addToFavorites(id){
+  if(!currentUser){openAuth();return}
+  const favs=DB.getArr('favorites_'+currentUser.id);
+  if(!favs.includes(id)){favs.push(id);DB.set('favorites_'+currentUser.id,favs);toast('Added to favorites! ⭐')}
+  else{toast('Already in favorites!','info')}
+}
+
+// ═══════════════════════════════════════════════════════════
+// FILE LIBRARY
+// ═══════════════════════════════════════════════════════════
+
+function renderFiles(filter=''){
+  const files=DB.getArr('uploadedFiles').filter(f=>!filter||f.name.toLowerCase().includes(filter.toLowerCase()));
+  const mine=currentUser?files.filter(f=>f.uploaderId===currentUser.id):[];
+  document.getElementById('allFilesGrid').innerHTML=renderFileGrid(files);
+  document.getElementById('myFilesGrid').innerHTML=mine.length?renderFileGrid(mine):`<div style="color:#aaa;padding:20px;text-align:center">You haven't uploaded any files yet.</div>`;
+}
+
+function renderFileGrid(files){
+  return files.map(f=>`
+    <div class="file-card">
+      <div class="file-icon">${f.icon||getFileIcon(f.type)}</div>
+      <div class="file-name">${f.name}</div>
+      <div class="file-meta">${f.category||'File'} · ${f.size||'?'}<br>by ${f.uploader||'Member'}<br>${timeAgo(f.timestamp)}</div>
+      <div class="flex gap-1 mt-2" style="flex-wrap:wrap">
+        ${f.blobUrl?`<button class="btn-sm btn-saffron" style="padding:4px 10px;font-size:12px" onclick="previewFile('${f.id}')">👁️ Preview</button>`:''}
+        <button class="btn-sm btn-ghost" style="padding:4px 10px;font-size:12px" onclick="downloadFile('${f.id}')">📥 Download</button>
+        ${currentUser&&currentUser.id===f.uploaderId?`<button class="btn-sm" style="background:var(--red);color:white;border-color:var(--red);padding:4px 8px;font-size:11px" onclick="deleteFile('${f.id}')">🗑️</button>`:''}
+      </div>
+    </div>`).join('')||`<div style="color:#aaa;padding:20px;text-align:center;grid-column:1/-1">No files found.</div>`;
+}
+
+function getFileIcon(type){
+  if(!type)return '📄';
+  if(type.includes('pdf'))return '📄';
+  if(type.includes('audio'))return '🎵';
+  if(type.includes('video'))return '🎥';
+  if(type.includes('image'))return '🖼️';
+  if(type.includes('word')||type.includes('doc'))return '📝';
+  return '📁';
+}
+
+function handleFileSelect(fileList){
+  if(!currentUser){openAuth();toast('Please login to upload','error');return}
+  Array.from(fileList).forEach(file=>{
+    const reader=new FileReader();
+    reader.onload=e=>{
+      const fileObj={id:'f'+Date.now()+Math.random(),name:file.name,type:file.type,
+        icon:getFileIcon(file.type),category:getCat(file.type),size:formatSize(file.size),
+        uploader:currentUser.name,uploaderId:currentUser.id,timestamp:Date.now(),
+        blobUrl:e.target.result};
+      const files=DB.getArr('uploadedFiles');files.push(fileObj);DB.set('uploadedFiles',files);
+      renderFiles();renderStats();
+      toast(`Uploaded: ${file.name} 📁`);
+      showUploadPreview(fileObj);
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+function handleDrop(e){
+  e.preventDefault();
+  document.getElementById('uploadZone').classList.remove('dragover');
+  handleFileSelect(e.dataTransfer.files);
+}
+
+function getCat(type){
+  if(type.includes('pdf'))return 'Shloka PDF';
+  if(type.includes('audio'))return 'Audio';
+  if(type.includes('video'))return 'Video';
+  if(type.includes('image'))return 'Image';
+  return 'Document';
+}
+
+function formatSize(bytes){
+  if(bytes<1024)return bytes+'B';
+  if(bytes<1048576)return(bytes/1024).toFixed(1)+'KB';
+  return(bytes/1048576).toFixed(1)+'MB';
+}
+
+function showUploadPreview(f){
+  const p=document.getElementById('uploadedPreview');
+  const div=document.createElement('div');
+  div.className='file-card';div.style.maxWidth='200px';
+  div.innerHTML=`<div class="file-icon">${f.icon}</div><div class="file-name">${f.name}</div>
+    <div class="file-meta">${f.size}</div>
+    ${f.type.includes('image')&&f.blobUrl?`<img src="${f.blobUrl}" style="width:100%;border-radius:6px;margin-top:6px;max-height:100px;object-fit:cover">`:''}
+    ${f.type.includes('audio')&&f.blobUrl?`<audio controls style="width:100%;margin-top:6px;height:32px" src="${f.blobUrl}"></audio>`:''}
+    <div class="badge-green badge mt-2" style="display:inline-block">✅ Uploaded</div>`;
+  p.prepend(div);
+}
+
+function previewFile(id){
+  const f=DB.getArr('uploadedFiles').find(x=>x.id===id);if(!f||!f.blobUrl)return;
+  const w=window.open('','_blank');
+  if(f.type.includes('image')){w.document.write(`<img src="${f.blobUrl}" style="max-width:100%">`)}
+  else if(f.type.includes('audio')){w.document.write(`<audio controls src="${f.blobUrl}" autoplay></audio>`)}
+  else if(f.type.includes('pdf')){w.document.write(`<iframe src="${f.blobUrl}" width="100%" height="100%" style="border:none;position:fixed;inset:0"></iframe>`)}
+  else{w.document.write(`<pre>${f.name}</pre><p>Preview not available</p>`)}
+}
+
+function downloadFile(id){
+  const f=DB.getArr('uploadedFiles').find(x=>x.id===id);if(!f)return;
+  if(f.blobUrl){const a=document.createElement('a');a.href=f.blobUrl;a.download=f.name;a.click();return}
+  toast('File available for download after upload','info');
+}
+
+function deleteFile(id){
+  if(!confirm('Delete this file?'))return;
+  const files=DB.getArr('uploadedFiles').filter(f=>f.id!==id);
+  DB.set('uploadedFiles',files);renderFiles();renderStats();toast('File deleted');
+}
+
+function searchFiles(q){renderFiles(q)}
+
+function switchFileTab(tab,btn){
+  document.querySelectorAll('#sec-files .tab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('fileTabUpload').style.display=tab==='upload'?'block':'none';
+  document.getElementById('fileTabBrowse').style.display=tab==='browse'?'block':'none';
+  document.getElementById('fileTabMine').style.display=tab==='mine'?'block':'none';
+  if(tab==='browse'||tab==='mine')renderFiles();
+}
+
+// ═══════════════════════════════════════════════════════════
+// CHANT ROOM (WebRTC)
+// ═══════════════════════════════════════════════════════════
+
+let localStream=null,micMuted=false,camOff=false;
+let verseInterval=null,curVerse=0,curSession=0;
+let chantParticipants=[];
+
+function startChantRoom(){
+  if(localStream){toast('Camera already active! 🎥','info');return}
+  navigator.mediaDevices.getUserMedia({video:{width:640,height:480},audio:true}).then(stream=>{
+    localStream=stream;
+    const main=document.getElementById('mainCell');
+    main.innerHTML=`<video id="localVideo" autoplay muted playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:10px;transform:scaleX(-1)"></video>
+      <div class="vc-name">${currentUser?currentUser.name:'You'} (You)</div>`;
+    document.getElementById('localVideo').srcObject=stream;
+    document.getElementById('startCamBtn').style.display='none';
+    document.getElementById('stopCamBtn').style.display='inline-flex';
+    document.getElementById('micBtn').classList.add('active-ctrl');
+    document.getElementById('camBtn').classList.add('active-ctrl');
+    // Add simulated participants
+    addSimParticipants();
+    toast('Joined the chant room! 🙏 Namaskaram!');
+    addChatMsg('System','Welcome to the chanting session! 🙏 Namaskaram!','#D4AF37');
+    addChatMsg(SIM_PARTICIPANTS[0].name,'Jai Hari Bol! So glad you joined us today.','#E53935');
+    startVerseScroll();
+  }).catch(e=>{
+    toast('Camera/Mic access needed. Please allow in browser.','error');
+    // Show without camera
+    addSimParticipants();
+    addChatMsg('System','Joined without camera. You can still follow along!','#D4AF37');
+    startVerseScroll();
+  });
+}
+
+function addSimParticipants(){
+  const grid=document.getElementById('videoGrid');
+  // Clear old sim cells
+  document.querySelectorAll('.sim-cell').forEach(c=>c.remove());
+  const count=3+Math.floor(Math.random()*3);
+  chantParticipants=SIM_PARTICIPANTS.slice(0,count);
+  chantParticipants.forEach(p=>{
+    const cell=document.createElement('div');
+    cell.className='video-cell sim-cell';
+    cell.innerHTML=`<div class="vc-av" style="font-size:40px">${p.icon}</div>
+      <div style="font-size:12px;color:var(--gold-light)">${p.name}<br><span style="color:#aaa;font-size:10px">${p.city}</span></div>`;
+    grid.appendChild(cell);
+  });
+  document.getElementById('crParticipants').textContent=`${chantParticipants.length+1} participants`;
+}
+
+function stopChantRoom(){
+  if(localStream){localStream.getTracks().forEach(t=>t.stop());localStream=null}
+  clearInterval(verseInterval);verseInterval=null;
+  const main=document.getElementById('mainCell');
+  main.innerHTML=`<div class="vc-av">🙏</div><div style="font-size:14px;color:var(--gold-light)">Start camera to join</div>`;
+  document.querySelectorAll('.sim-cell').forEach(c=>c.remove());
+  document.getElementById('startCamBtn').style.display='inline-flex';
+  document.getElementById('stopCamBtn').style.display='none';
+  document.getElementById('micBtn').classList.remove('active-ctrl');
+  document.getElementById('camBtn').classList.remove('active-ctrl');
+  document.getElementById('crParticipants').textContent='0 participants';
+  toast('Left the chant room. Namaskaram! 🙏');
+}
+
+function toggleMic(){
+  if(!localStream)return;
+  micMuted=!micMuted;
+  localStream.getAudioTracks().forEach(t=>t.enabled=!micMuted);
+  document.getElementById('micBtn').innerHTML=micMuted?'🔇':'🎙️';
+  document.getElementById('micBtn').classList.toggle('active-ctrl',!micMuted);
+}
+
+function toggleCam(){
+  if(!localStream)return;
+  camOff=!camOff;
+  localStream.getVideoTracks().forEach(t=>t.enabled=!camOff);
+  document.getElementById('camBtn').innerHTML=camOff?'📷':'📹';
+  document.getElementById('camBtn').classList.toggle('active-ctrl',!camOff);
+}
+
+function startVerseScroll(){clearInterval(verseInterval);updateVerseDisplay();verseInterval=setInterval(nextVerse,15000)}
+function stopVersePlay(){clearInterval(verseInterval);verseInterval=null;document.getElementById('playBtn').innerHTML='▶️'}
+function toggleVersePlay(){if(verseInterval){stopVersePlay()}else{startVerseScroll();document.getElementById('playBtn').innerHTML='⏸️'}}
+
+function nextVerse(){
+  const verses=CHANT_SESSIONS[curSession].verses;
+  curVerse=(curVerse+1)%verses.length;updateVerseDisplay();
+}
+function prevVerse(){
+  const verses=CHANT_SESSIONS[curSession].verses;
+  curVerse=(curVerse-1+verses.length)%verses.length;updateVerseDisplay();
+}
+function updateVerseDisplay(){
+  const verses=CHANT_SESSIONS[curSession].verses;
+  const v=verses[curVerse];
+  document.getElementById('verseText').innerHTML=v.d.split('\n').join('<br>');
+  document.getElementById('verseRoman').textContent=v.r;
+  document.getElementById('verseNum').textContent=`${curVerse+1} / ${verses.length}`;
+}
+function updateChantSession(idx){
+  curSession=idx;curVerse=0;
+  document.getElementById('crTitle').textContent=`🎵 ${CHANT_SESSIONS[idx].name} Session`;
+  updateVerseDisplay();
+}
+
+document.getElementById('shlokaSelect').addEventListener('change',e=>updateChantSession(parseInt(e.target.value)));
+
+function sendChatMsg(){
+  if(!currentUser&&!localStream){openAuth();return}
+  const input=document.getElementById('chatInput');
+  const text=input.value.trim();if(!text)return;
+  const name=currentUser?currentUser.name:'Guest';
+  const color=currentUser?currentUser.color:'#7B1F1F';
+  addChatMsg(name,text,color);
+  input.value='';
+  // Simulate a reply sometimes
+  if(Math.random()<0.3){
+    setTimeout(()=>{
+      const p=SIM_PARTICIPANTS[Math.floor(Math.random()*SIM_PARTICIPANTS.length)];
+      const replies=['🙏 Jai Hari Bol!','Beautiful! 🕉️','Wonderful chanting!','Om Namah Shivaya 🙏','Thank you for sharing!','Bahut sundar!'];
+      addChatMsg(p.name,replies[Math.floor(Math.random()*replies.length)],p.color);
+    },1500+Math.random()*2000);
+  }
+}
+
+function addChatMsg(name,text,color='#7B1F1F'){
+  const chat=document.getElementById('chantChat');
+  const div=document.createElement('div');
+  div.style.cssText='display:flex;gap:8px;align-items:flex-start';
+  div.innerHTML=`<div style="width:28px;height:28px;border-radius:50%;background:${color};color:white;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0">${name[0]}</div>
+    <div><span style="font-size:13px;font-weight:700;color:var(--maroon)">${name}: </span>
+    <span style="font-size:14px;color:#444">${text}</span></div>`;
+  chat.appendChild(div);chat.scrollTop=chat.scrollHeight;
+}
+
+// ═══════════════════════════════════════════════════════════
+// EVENTS
+// ═══════════════════════════════════════════════════════════
+
+function renderEvents(){
+  const events=DB.getArr('events').sort((a,b)=>new Date(a.date)-new Date(b.date));
+  document.getElementById('eventsList').innerHTML=events.length?events.map(ev=>{
+    const d=new Date(ev.date+'T00:00:00');
+    const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    const isAttending=currentUser&&ev.attendees&&ev.attendees.includes(currentUser.id);
+    const isPast=d<new Date();
+    return `<div class="event-card${isPast?' opacity-50':''}">
+      <div class="event-date-box" style="${isPast?'background:linear-gradient(135deg,#888,#666)':''}">
+        <div class="ed-day">${d.getDate()}</div>
+        <div class="ed-month">${months[d.getMonth()]}</div>
+      </div>
+      <div class="event-info">
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:4px">
+          <span class="badge">${ev.type||'Event'}</span>
+          <span class="badge" style="background:rgba(100,100,255,.08);border-color:rgba(100,100,255,.3);color:#4527A0">${ev.city}</span>
+          ${isPast?'<span class="text-xs text-muted">Ended</span>':''}
+        </div>
+        <div class="event-title">${ev.title}</div>
+        <div class="event-detail">🕐 ${ev.time} &nbsp;|&nbsp; 👥 ${(ev.attendees||[]).length} attending</div>
+        ${ev.desc?`<div style="font-size:13px;color:#666;margin-top:4px;line-height:1.5">${ev.desc}</div>`:''}
+        <div class="event-actions">
+          ${!isPast?(isAttending?
+            `<button class="btn-sm" style="background:rgba(22,163,74,.1);color:var(--green);border:1px solid rgba(22,163,74,.3)" onclick="rsvpEvent('${ev.id}',false,this)">✅ Attending</button>`:
+            `<button class="btn-sm btn-primary" onclick="rsvpEvent('${ev.id}',true,this)">🙏 RSVP</button>`):''}
+          ${currentUser?`<button class="btn-sm btn-ghost" onclick="deleteEvent('${ev.id}')">🗑️ Delete</button>`:''}
+        </div>
+      </div>
+    </div>`;
+  }).join(''):`<div class="card"><div class="card-body" style="text-align:center;padding:30px;color:#aaa">No events yet. Create the first one! 🙏</div></div>`;
+
+  // Sidebar events
+  renderSidebarEvents();
+}
+
+function createEvent(){
+  const title=document.getElementById('evTitle').value.trim();
+  const date=document.getElementById('evDate').value;
+  const time=document.getElementById('evTime').value;
+  const city=document.getElementById('evCity').value;
+  const type=document.getElementById('evType').value;
+  const desc=document.getElementById('evDesc').value.trim();
+  if(!title||!date){toast('Please enter title and date','error');return}
+  const ev={id:'e'+Date.now(),title,date,time:time||'TBD',city,type,desc,attendees:currentUser?[currentUser.id]:[]};
+  DB.pushTo('events',ev);
+  toast('Event created! 🎉');
+  document.getElementById('evTitle').value='';document.getElementById('evDate').value='';
+  document.getElementById('evDesc').value='';
+  renderEvents();
+}
+
+function rsvpEvent(id,join,btn){
+  if(!currentUser){openAuth();return}
+  const events=DB.getArr('events');const ev=events.find(e=>e.id===id);if(!ev)return;
+  if(!ev.attendees)ev.attendees=[];
+  if(join){if(!ev.attendees.includes(currentUser.id))ev.attendees.push(currentUser.id);
+    btn.className='btn-sm';btn.style='background:rgba(22,163,74,.1);color:var(--green);border:1px solid rgba(22,163,74,.3)';
+    btn.textContent='✅ Attending';btn.onclick=()=>rsvpEvent(id,false,btn);toast('RSVP confirmed! See you there 🙏')}
+  else{ev.attendees=ev.attendees.filter(x=>x!==currentUser.id);
+    btn.className='btn-sm btn-primary';btn.textContent='🙏 RSVP';btn.onclick=()=>rsvpEvent(id,true,btn);toast('RSVP cancelled')}
+  DB.set('events',events);
+}
+
+function deleteEvent(id){
+  if(!confirm('Delete this event?'))return;
+  DB.set('events',DB.getArr('events').filter(e=>e.id!==id));
+  renderEvents();toast('Event deleted');
+}
+
+function renderSidebarEvents(){
+  const events=DB.getArr('events').filter(e=>new Date(e.date+'T00:00:00')>=new Date()).sort((a,b)=>new Date(a.date)-new Date(b.date)).slice(0,4);
+  const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  document.getElementById('sidebarEvents').innerHTML=events.map(ev=>{
+    const d=new Date(ev.date+'T00:00:00');
+    return `<div class="event-mini">
+      <div class="em-date"><div class="em-day">${d.getDate()}</div><div>${months[d.getMonth()]}</div></div>
+      <div class="em-info"><div class="em-title">${ev.title}</div>
+        <div class="em-detail">🕐 ${ev.time} · ${ev.city}</div>
+        <div style="font-size:11px;color:var(--saffron);margin-top:2px">${(ev.attendees||[]).length} attending</div>
+      </div></div>`;
+  }).join('')||`<div style="text-align:center;color:#aaa;padding:14px;font-size:13px">No upcoming events. <span style="color:var(--saffron);cursor:pointer" onclick="showSection('events')">Create one →</span></div>`;
+}
+
+// ═══════════════════════════════════════════════════════════
+// CITY GROUPS
+// ═══════════════════════════════════════════════════════════
+
+function renderCities(){
+  const joined=DB.getArr('joinedCities');
+  const members=DB.getArr('members');
+  const cityMems=DB.get('cityMembers')||{};
+  document.getElementById('citiesGrid').innerHTML=CITIES_DEF.map(c=>{
+    const isJoined=joined.includes(c.name);
+    const cnt=(cityMems[c.name]||[]).length+c.members;
+    return `<div class="card" style="overflow:visible">
+      <div style="background:${c.color};height:6px;border-radius:14px 14px 0 0"></div>
+      <div class="card-body">
+        <div style="font-size:30px;margin-bottom:6px">${c.icon}</div>
+        <div style="font-family:'Cinzel Decorative',serif;font-size:13px;color:var(--maroon);margin-bottom:4px">${c.name}</div>
+        <div style="font-size:13px;color:#888;margin-bottom:10px">👥 ${cnt} members</div>
+        <div style="margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap">
+          ${(members.filter(m=>m.city===c.name).slice(0,3)).map(m=>`<span style="font-size:18px" title="${m.name}">${m.avatar||'🙏'}</span>`).join('')}
+        </div>
+        <button class="btn-sm ${isJoined?'btn-green':'btn-saffron'} w-full" style="justify-content:center" onclick="joinCity('${c.name}',this)">
+          ${isJoined?'✅ Joined':'+ Join Group'}
+        </button>
+        <button class="btn-sm btn-ghost w-full" style="margin-top:6px;justify-content:center" onclick="openForum('meetups')">
+          💬 Discuss
+        </button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function joinCity(name,btn){
+  if(!currentUser){openAuth();return}
+  const joined=DB.getArr('joinedCities');
+  if(!joined.includes(name)){
+    joined.push(name);DB.set('joinedCities',joined);
+    btn.className='btn-sm btn-green w-full';btn.style='justify-content:center';btn.textContent='✅ Joined';
+    // Add to city members
+    const cm=DB.get('cityMembers')||{};if(!cm[name])cm[name]=[];
+    if(!cm[name].includes(currentUser.id))cm[name].push(currentUser.id);
+    DB.set('cityMembers',cm);
+    toast(`Joined ${name} group! 🏙️`);
+    renderCitySidebar();
+  } else {
+    joined.splice(joined.indexOf(name),1);DB.set('joinedCities',joined);
+    btn.className='btn-sm btn-saffron w-full';btn.style='justify-content:center';btn.textContent='+ Join Group';
+    toast(`Left ${name} group`);renderCitySidebar();
+  }
+}
+
+function renderCitySidebar(){
+  const joined=DB.getArr('joinedCities');
+  document.getElementById('citySidebar').innerHTML=CITIES_DEF.slice(0,10).map(c=>{
+    const isJ=joined.includes(c.name);
+    return `<div class="city-item ${isJ?'joined':''}">
+      <div class="city-dot" style="background:${c.color}"></div>
+      <span class="city-name" onclick="showSection('cities')">${c.name}</span>
+      <span class="city-count">${c.members}</span>
+      ${isJ?'':`<button class="city-join" onclick="joinCity('${c.name}',this)">Join</button>`}
+    </div>`;
+  }).join('')+`<a onclick="showSection('cities')" style="display:block;text-align:center;margin-top:8px;color:var(--saffron);font-size:14px;font-weight:700;cursor:pointer">+ View All Cities →</a>`;
+}
+
+// ═══════════════════════════════════════════════════════════
+// MEMBERS
+// ═══════════════════════════════════════════════════════════
+
+function renderMembers(filter=''){
+  const members=DB.getArr('members').filter(m=>!filter||
+    m.name.toLowerCase().includes(filter.toLowerCase())||
+    m.city.toLowerCase().includes(filter.toLowerCase()));
+  document.getElementById('membersGrid').innerHTML=members.map(m=>`
+    <div class="member-card" onclick="viewMember('${m.id}')">
+      <div class="mc-av" style="background:${m.color||'#7B1F1F'};border-color:${m.color||'#7B1F1F'}">${m.avatar||'🙏'}</div>
+      <div class="mc-name">${m.name}</div>
+      <div class="mc-city">${m.city} ${m.gotra?'· '+m.gotra:''}</div>
+      <div style="margin-top:6px;font-size:11px">
+        ${m.online?`<span class="mc-online"></span><span style="color:#22c55e;font-size:11px">Online</span>`:'<span style="color:#aaa;font-size:11px">Offline</span>'}
+      </div>
+    </div>`).join('')||`<div style="color:#aaa;padding:20px;text-align:center;grid-column:1/-1">No members found.</div>`;
+
+  // Online members sidebar
+  const online=DB.getArr('members').filter(m=>m.online).slice(0,6);
+  document.getElementById('onlineMembers').innerHTML=online.map(m=>`
+    <div class="member-row">
+      <div class="mr-av" style="background:${m.color||'#7B1F1F'}">${m.avatar||'🙏'}<div class="online-pip"></div></div>
+      <div><div class="mr-name">${m.name}</div><div class="mr-city">${m.city}</div></div>
+    </div>`).join('')+`<a onclick="showSection('members')" style="display:block;text-align:center;margin-top:8px;color:var(--saffron);font-size:13px;font-weight:700;cursor:pointer">View all →</a>`;
+}
+
+function searchMembers(q){renderMembers(q)}
+
+function viewMember(id){
+  const m=DB.getArr('members').find(x=>x.id===id);if(!m)return;
+  const posts=DB.getArr('posts').filter(p=>p.authorId===id);
+  document.getElementById('profileModalContent').innerHTML=`
+    <div style="text-align:center;margin-bottom:20px">
+      <div style="width:80px;height:80px;border-radius:50%;background:${m.color};color:white;font-size:32px;display:flex;align-items:center;justify-content:center;margin:0 auto 12px;border:3px solid var(--gold)">${m.avatar||'🙏'}</div>
+      <div style="font-family:'Cinzel Decorative',serif;font-size:18px;color:var(--maroon)">${m.name}</div>
+      <div style="font-size:13px;color:#888;margin-top:4px">${m.city} · ${m.gotra||''} Gotra</div>
+      ${m.online?'<div style="color:#22c55e;font-size:13px;margin-top:4px">🟢 Online</div>':'<div style="color:#aaa;font-size:13px;margin-top:4px">Offline</div>'}
+    </div>
+    <div class="stat-boxes">
+      <div class="stat-box"><div class="stat-val">${posts.length}</div><div class="stat-key">Posts</div></div>
+      <div class="stat-box"><div class="stat-val">${posts.reduce((a,p)=>(p.replies||[]).length+a,0)}</div><div class="stat-key">Replies</div></div>
+      <div class="stat-box"><div class="stat-val">${new Date(m.joined).getFullYear()}</div><div class="stat-key">Joined</div></div>
+    </div>
+    <div style="margin-top:16px">
+      <div style="font-weight:700;color:var(--maroon);margin-bottom:10px">Recent Posts</div>
+      ${posts.slice(0,3).map(p=>`<div style="border-bottom:1px solid var(--bdr);padding:8px 0;cursor:pointer" onclick="openForum('${p.forumId}','${p.id}');closeModal('profileModal')"><div style="font-size:14px;font-weight:700;color:var(--maroon)">${p.title}</div><div style="font-size:12px;color:#888">${timeAgo(p.timestamp)}</div></div>`).join('')||'<div style="color:#aaa;font-size:13px">No posts yet</div>'}
+    </div>`;
+  document.getElementById('profileModal').classList.add('open');
+}
+
+// ═══════════════════════════════════════════════════════════
+// PROFILE
+// ═══════════════════════════════════════════════════════════
+
+function renderProfile(){
+  const c=document.getElementById('profileContent');
+  if(!currentUser){
+    c.innerHTML=`<div class="info-box" style="text-align:center;padding:30px"><div style="font-size:48px;margin-bottom:16px">🙏</div><div style="font-size:18px;font-weight:700;color:var(--maroon)">Please Login</div><div style="margin-top:16px"><button class="btn btn-primary" onclick="openAuth('login')">🔑 Login / Join</button></div></div>`;
+    return;
+  }
+  const posts=DB.getArr('posts').filter(p=>p.authorId===currentUser.id);
+  const files=DB.getArr('uploadedFiles').filter(f=>f.uploaderId===currentUser.id);
+  const events=DB.getArr('events').filter(e=>e.attendees&&e.attendees.includes(currentUser.id));
+  const joined=DB.getArr('joinedCities');
+  c.innerHTML=`
+    <div class="profile-hero">
+      <div class="profile-av-big">${currentUser.avatar||'🙏'}</div>
+      <div>
+        <div class="profile-name">${currentUser.name}</div>
+        <div class="profile-details">
+          🏙️ ${currentUser.city}&nbsp;&nbsp;|&nbsp;&nbsp;🕉️ ${currentUser.gotra||'—'} Gotra<br>
+          📧 ${currentUser.email}<br>
+          📅 Member since ${new Date(currentUser.joined).toLocaleDateString('en-IN',{month:'long',year:'numeric'})}
+        </div>
+        <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn-sm btn-saffron" onclick="openAuth()">Edit Profile</button>
+          <button class="btn-sm btn-ghost" style="color:var(--gold-light);border-color:rgba(212,175,55,.4)" onclick="logout()">Logout</button>
+        </div>
+      </div>
+    </div>
+    <div class="stat-boxes">
+      <div class="stat-box"><div class="stat-val">${posts.length}</div><div class="stat-key">Posts</div></div>
+      <div class="stat-box"><div class="stat-val">${files.length}</div><div class="stat-key">Files Uploaded</div></div>
+      <div class="stat-box"><div class="stat-val">${events.length}</div><div class="stat-key">Events RSVP'd</div></div>
+    </div>
+    <div class="card mt-3">
+      <div class="card-head"><span>🏙️</span><span class="card-title">My City Groups (${joined.length})</span></div>
+      <div class="card-body">${joined.length?joined.map(c=>`<span class="badge" style="margin-right:8px;margin-bottom:8px">${c}</span>`).join(''):'<span style="color:#aaa;font-size:13px">No city groups joined yet. <a onclick="showSection(\'cities\')" style="color:var(--saffron);cursor:pointer">Browse Cities →</a></span>'}</div>
+    </div>
+    <div class="card">
+      <div class="card-head"><span>📝</span><span class="card-title">My Posts (${posts.length})</span></div>
+      <div class="card-body">${posts.length?posts.slice(0,5).map(p=>renderPostCard(p,true)).join(''):'<div style="color:#aaa;font-size:13px;text-align:center;padding:16px">No posts yet. Start sharing! <button class="btn-sm btn-saffron" onclick="openNewPostModal()">✍️ New Post</button></div>'}</div>
+    </div>
+    <div class="card">
+      <div class="card-head"><span>📂</span><span class="card-title">My Uploads (${files.length})</span></div>
+      <div class="card-body"><div class="files-grid">${files.length?renderFileGrid(files.slice(0,6)):'<div style="color:#aaa;font-size:13px">No files uploaded yet. <button class="btn-sm btn-saffron" onclick="showSection(\'files\')">Upload Now</button></div>'}</div></div>
+    </div>`;
+}
+
+// ═══════════════════════════════════════════════════════════
+// STATS & SIDEBAR
+// ═══════════════════════════════════════════════════════════
+
+function renderStats(){
+  const m=DB.getArr('members').length;
+  const f=DB.getArr('uploadedFiles').length;
+  const p=DB.getArr('posts').length;
+  ['statMembers','memberCount'].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=m});
+  ['statFiles','fileCount'].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=f});
+  if(document.getElementById('statPosts'))document.getElementById('statPosts').textContent=p;
+  if(document.getElementById('liveCount'))document.getElementById('liveCount').textContent=DB.getArr('members').filter(x=>x.online).length;
+}
+
+// ═══════════════════════════════════════════════════════════
+// UTILITIES
+// ═══════════════════════════════════════════════════════════
+
+function timeAgo(ts){
+  const diff=(Date.now()-ts)/1000;
+  if(diff<60)return 'Just now';if(diff<3600)return Math.floor(diff/60)+' min ago';
+  if(diff<86400)return Math.floor(diff/3600)+' hr ago';if(diff<604800)return Math.floor(diff/86400)+' days ago';
+  return new Date(ts).toLocaleDateString('en-IN',{day:'numeric',month:'short'});
+}
+
+function toast(msg,type='success'){
+  const t=document.createElement('div');t.className='toast';
+  t.textContent=type==='error'?'❌ '+msg:type==='info'?'ℹ️ '+msg:'✅ '+msg;
+  t.style.background=type==='error'?'#7f1d1d':type==='info'?'#1e3a5f':'var(--maroon)';
+  document.body.appendChild(t);setTimeout(()=>t.remove(),3200);
+}
+
+// Close modals on overlay click
+['authModal','profileModal'].forEach(id=>{
+  document.getElementById(id).addEventListener('click',function(e){if(e.target===this)closeModal(id)});
+});
+
+// Keyboard
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal('authModal');closeModal('profileModal')}});
+
+// ═══════════════════════════════════════════════════════════
+// INIT
+// ═══════════════════════════════════════════════════════════
+
+function init(){
+  seedIfEmpty();
+  renderPanchang();
+  if(currentUser)updateHeaderUser();
+  renderHome();
+  renderCitySidebar();
+  renderMembers();
+  renderSidebarEvents();
+  renderStats();
+  // Set today's date as default for event creation
+  document.getElementById('evDate').value=new Date().toISOString().split('T')[0];
+  // Keep panchang updating daily (midnight refresh)
+  const msToMidnight=new Date().setHours(24,0,0,0)-Date.now();
+  setTimeout(()=>{renderPanchang();setInterval(renderPanchang,86400000)},msToMidnight);
+}
+
+init();
+</script>
+</body>
+</html>
